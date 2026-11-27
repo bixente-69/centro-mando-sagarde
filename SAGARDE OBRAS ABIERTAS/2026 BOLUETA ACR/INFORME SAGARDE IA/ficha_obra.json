@@ -22123,7 +22123,7 @@
   "materiales": {
     "ultimo_mes": "Noviembre26",
     "ultima_fecha": "02/11/2026",
-    "dias_desde": 18,
+    "dias_desde": 25,
     "meses": [
       "Marzo26",
       "Abril26",
@@ -22132,23 +22132,24 @@
       "Julio26",
       "Noviembre26"
     ],
-    "n_items": 37,
+    "n_items": 61,
     "aviso": null,
     "_meta": {
-      "actualizado": "20/11/2026 13:34"
+      "actualizado": "27/11/2026 15:09"
     }
   },
   "documentos": {
-    "total": 141,
+    "total": 144,
     "por_categoria": {
       "Excel": 7,
       "Imágenes": 78,
-      "Otros": 21,
+      "Otros": 23,
       "PDF": 24,
+      "Planos y gráfica": 1,
       "Word": 11
     },
     "_meta": {
-      "actualizado": "12/11/2026 12:44"
+      "actualizado": "27/11/2026 15:09"
     }
   },
   "contactos": []
