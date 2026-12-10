@@ -2,29 +2,29 @@
   "version": "4.3",
   "catalogo_version": "1.3",
   "obra": "2026 OLABEAGA BILBAO",
-  "revision": "27/11/2026",
+  "revision": "03/12/2026",
   "sin_base": false,
-  "edad_revision_dias": 0,
+  "edad_revision_dias": 7,
   "revision_caducada": false,
   "estado_obra": null,
   "historial_confirmado_terminado": false,
-  "generado": "27/11/2026 15:09",
+  "generado": "10/12/2026 06:44",
   "resumen": {
-    "listos": 21,
+    "listos": 23,
     "verificar": 0,
-    "unidades_listas": 175,
+    "unidades_listas": 173,
     "unidades_verificar": 0,
-    "bloqueados": 29,
-    "otros_gremios": 16,
+    "bloqueados": 27,
+    "otros_gremios": 15,
     "dudas": 0,
     "sin_revisar": 0,
     "unidades_sin_revisar": 0,
-    "terminados": 0,
+    "terminados": 1,
     "inventario_total": 66,
-    "detalle_total": 1458,
+    "detalle_total": 1453,
     "preguntas_pendientes": 0,
     "viviendas": 12,
-    "zonas_comunes": 3,
+    "zonas_comunes": 5,
     "edificio": 6
   },
   "items": [
@@ -64,7 +64,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -73,7 +73,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -82,7 +82,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -91,7 +91,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -100,7 +100,7 @@
             "A (DPX)"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -109,7 +109,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 2",
@@ -169,7 +169,7 @@
       "n_celdas": 14,
       "n_ubicaciones": 14,
       "n_unidades": 14,
-      "estado_actual": "/: 2 · Pendiente: 12",
+      "estado_actual": "/: 8 · Pendiente: 6",
       "motivo": "Abre el frente inicial de instalaciones.",
       "impacto_gremios": "Abre el frente inicial de instalaciones.",
       "orden": 1
@@ -448,7 +448,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "/"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -457,7 +457,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "/"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -466,7 +466,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -475,7 +475,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -484,7 +484,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -493,7 +493,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -502,7 +502,7 @@
             "A (DPX)"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 1",
@@ -511,7 +511,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 2",
@@ -616,7 +616,7 @@
       "n_celdas": 19,
       "n_ubicaciones": 19,
       "n_unidades": 2,
-      "estado_actual": "M: 8 · /: 4 · Pendiente: 7",
+      "estado_actual": "M: 14 · /: 4 · Pendiente: 1",
       "motivo": "Infraestructura vertical de servicios comunes.",
       "impacto_gremios": "Infraestructura vertical de servicios comunes.",
       "orden": 4
@@ -657,7 +657,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -666,7 +666,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -675,7 +675,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -684,7 +684,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -693,7 +693,7 @@
             "A (DPX)"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 1",
@@ -702,7 +702,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 2",
@@ -771,7 +771,7 @@
       "n_celdas": 15,
       "n_ubicaciones": 15,
       "n_unidades": 8,
-      "estado_actual": "M: 6 · /: 2 · Pendiente: 7",
+      "estado_actual": "M: 12 · /: 2 · Pendiente: 1",
       "motivo": "Abre el frente de zonas comunes.",
       "impacto_gremios": "Abre el frente de zonas comunes.",
       "orden": 5
@@ -971,24 +971,6 @@
         },
         {
           "edificio": "PORTAL 2",
-          "planta": "3ª",
-          "unidades": [
-            "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "/"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "3ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "M"
-        },
-        {
-          "edificio": "PORTAL 2",
           "planta": "4ª",
           "unidades": [
             "A"
@@ -1042,10 +1024,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 10,
-      "n_ubicaciones": 10,
-      "n_unidades": 10,
-      "estado_actual": "M: 1 · /: 1 · Pendiente: 8",
+      "n_celdas": 8,
+      "n_ubicaciones": 8,
+      "n_unidades": 8,
+      "estado_actual": "Pendiente: 8",
       "motivo": "Caja o envolvente colocada; no equivale a cuadro mecanizado.",
       "impacto_gremios": "Caja o envolvente colocada; no equivale a cuadro mecanizado.",
       "orden": 7
@@ -1061,6 +1043,15 @@
       "orden_ejecucion": 130,
       "fase_nombre": "Instalación interior",
       "ubicaciones": [
+        {
+          "edificio": "PORTAL 1",
+          "planta": "4ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
         {
           "edificio": "PORTAL 2",
           "planta": "4ª",
@@ -1086,13 +1077,13 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         }
       ],
-      "n_celdas": 3,
-      "n_ubicaciones": 3,
-      "n_unidades": 3,
-      "estado_actual": "Pendiente: 3",
+      "n_celdas": 4,
+      "n_ubicaciones": 4,
+      "n_unidades": 4,
+      "estado_actual": "M: 1 · Pendiente: 3",
       "motivo": "Prepara los recorridos de la instalación.",
       "impacto_gremios": "Prepara los recorridos de la instalación.",
       "orden": 8
@@ -1110,15 +1101,6 @@
       "ubicaciones": [
         {
           "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "M"
-        },
-        {
-          "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidades": [
             "A"
@@ -1158,15 +1140,6 @@
           "planta": "1ª",
           "unidades": [
             "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "1ª",
-          "unidades": [
-            "B"
           ],
           "n_unidades": 1,
           "estado_actual": "Pendiente"
@@ -1235,10 +1208,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 14,
-      "n_ubicaciones": 14,
-      "n_unidades": 14,
-      "estado_actual": "M: 2 · Pendiente: 12",
+      "n_celdas": 12,
+      "n_ubicaciones": 12,
+      "n_unidades": 12,
+      "estado_actual": "M: 1 · Pendiente: 11",
       "motivo": "Cableado general; no incluye cableados especiales.",
       "impacto_gremios": "Cableado general; no incluye cableados especiales.",
       "orden": 9
@@ -1256,24 +1229,6 @@
       "ubicaciones": [
         {
           "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidades": [
-            "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidades": [
             "A"
@@ -1313,15 +1268,6 @@
           "planta": "1ª",
           "unidades": [
             "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "1ª",
-          "unidades": [
-            "B"
           ],
           "n_unidades": 1,
           "estado_actual": "Pendiente"
@@ -1417,10 +1363,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 18,
-      "n_ubicaciones": 18,
-      "n_unidades": 18,
-      "estado_actual": "Pendiente: 18",
+      "n_celdas": 15,
+      "n_ubicaciones": 15,
+      "n_unidades": 15,
+      "estado_actual": "Pendiente: 15",
       "motivo": "Cableado específico de telecomunicaciones.",
       "impacto_gremios": "Cableado específico de telecomunicaciones.",
       "orden": 10
@@ -1856,24 +1802,6 @@
       "ubicaciones": [
         {
           "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidades": [
-            "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "M"
-        },
-        {
-          "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidades": [
             "A"
@@ -1897,16 +1825,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "1ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "M"
         },
         {
           "edificio": "PORTAL 2",
@@ -1915,7 +1834,7 @@
             "A"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 2",
@@ -1924,34 +1843,7 @@
             "B"
           ],
           "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidades": [
-            "A"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "Pendiente"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidades": [
-            "B"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "M"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidades": [
-            "C"
-          ],
-          "n_unidades": 1,
-          "estado_actual": "M"
+          "estado_actual": "/"
         },
         {
           "edificio": "PORTAL 3",
@@ -1967,15 +1859,24 @@
           "planta": "2ª",
           "unidades": [
             "C"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "3ª",
+          "unidades": [
+            "B"
           ],
           "n_unidades": 1,
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 13,
-      "n_ubicaciones": 13,
-      "n_unidades": 13,
-      "estado_actual": "M: 3 · Pendiente: 10",
+      "n_celdas": 8,
+      "n_ubicaciones": 8,
+      "n_unidades": 8,
+      "estado_actual": "M: 1 · /: 2 · Pendiente: 5",
       "motivo": "Libera el frente para pintura.",
       "impacto_gremios": "Libera el frente para pintura.",
       "orden": 13
@@ -2001,6 +1902,24 @@
           "estado_actual": "Pendiente"
         },
         {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidades": [
@@ -2055,10 +1974,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 7,
-      "n_ubicaciones": 7,
-      "n_unidades": 7,
-      "estado_actual": "Pendiente: 7",
+      "n_celdas": 9,
+      "n_ubicaciones": 9,
+      "n_unidades": 9,
+      "estado_actual": "Pendiente: 9",
       "motivo": "Cierra conexiones eléctricas.",
       "impacto_gremios": "Cierra conexiones eléctricas.",
       "orden": 14
@@ -2075,6 +1994,33 @@
       "fase_nombre": "Conexiones",
       "ubicaciones": [
         {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidades": [
+            "A"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidades": [
@@ -2102,10 +2048,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 3,
-      "n_ubicaciones": 3,
-      "n_unidades": 3,
-      "estado_actual": "Pendiente: 3",
+      "n_celdas": 6,
+      "n_ubicaciones": 6,
+      "n_unidades": 6,
+      "estado_actual": "Pendiente: 6",
       "motivo": "Cierra conexiones de telecomunicaciones.",
       "impacto_gremios": "Cierra conexiones de telecomunicaciones.",
       "orden": 15
@@ -2331,6 +2277,24 @@
           "estado_actual": "Pendiente"
         },
         {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "1ª",
+          "unidades": [
+            "B"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        },
+        {
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidades": [
@@ -2385,10 +2349,10 @@
           "estado_actual": "Pendiente"
         }
       ],
-      "n_celdas": 7,
-      "n_ubicaciones": 7,
-      "n_unidades": 7,
-      "estado_actual": "Pendiente: 7",
+      "n_celdas": 9,
+      "n_ubicaciones": 9,
+      "n_unidades": 9,
+      "estado_actual": "Pendiente: 9",
       "motivo": "No equivale a cuadros presentados ni a placas y tapas.",
       "impacto_gremios": "No equivale a cuadros presentados ni a placas y tapas.",
       "orden": 17
@@ -2481,6 +2445,35 @@
       "orden": 20
     },
     {
+      "tarea_id": "garaje_tubeado_emp",
+      "trabajo": "Tubeado empotrado",
+      "situacion": "LISTO",
+      "categoria": "VIABLE",
+      "ambito": "zona_comun",
+      "ambito_nombre": "Zonas comunes",
+      "prioridad": "P2",
+      "orden_ejecucion": 520,
+      "fase_nombre": "Instalación interior",
+      "ubicaciones": [
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidades": [
+            "z_mvuud7be_9"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "/"
+        }
+      ],
+      "n_celdas": 1,
+      "n_ubicaciones": 1,
+      "n_unidades": 1,
+      "estado_actual": "/: 1",
+      "motivo": "Ruta empotrada: va antes que el lucido en obra real, pero no depende de él (§4.1).",
+      "impacto_gremios": "Ruta empotrada: va antes que el lucido en obra real, pero no depende de él (§4.1).",
+      "orden": 21
+    },
+    {
       "tarea_id": "garaje_cableado_emp",
       "trabajo": "Cableado empotrado",
       "situacion": "LISTO",
@@ -2507,7 +2500,36 @@
       "estado_actual": "Pendiente: 1",
       "motivo": "Cableado de circuitos de la ruta empotrada de la zona.",
       "impacto_gremios": "Cableado de circuitos de la ruta empotrada de la zona.",
-      "orden": 21
+      "orden": 22
+    },
+    {
+      "tarea_id": "garaje_cuadro_tubeado_cableado",
+      "trabajo": "Tubeado y cableado hasta cuadro secundario",
+      "situacion": "LISTO",
+      "categoria": "VIABLE",
+      "ambito": "zona_comun",
+      "ambito_nombre": "Zonas comunes",
+      "prioridad": "P2",
+      "orden_ejecucion": 580,
+      "fase_nombre": "Cuadros",
+      "ubicaciones": [
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidades": [
+            "z_mvuud7be_9"
+          ],
+          "n_unidades": 1,
+          "estado_actual": "Pendiente"
+        }
+      ],
+      "n_celdas": 1,
+      "n_ubicaciones": 1,
+      "n_unidades": 1,
+      "estado_actual": "Pendiente: 1",
+      "motivo": "Desde el cuadro general de la zona. Todo cuadro lo lleva, sea o no nuestro por dentro.",
+      "impacto_gremios": "Desde el cuadro general de la zona. Todo cuadro lo lleva, sea o no nuestro por dentro.",
+      "orden": 23
     }
   ],
   "detalle_items": [
@@ -3545,8 +3567,8 @@
       "edificio": "PORTAL 1",
       "planta": "2ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3565,7 +3587,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -3582,8 +3604,8 @@
       "edificio": "PORTAL 1",
       "planta": "2ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3602,7 +3624,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -3619,8 +3641,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3639,7 +3661,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -3656,8 +3678,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3676,7 +3698,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -3693,8 +3715,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "A (DPX)",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3713,7 +3735,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -3730,8 +3752,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Abre el frente inicial de instalaciones.",
       "dependencias_cumplidas": [
@@ -3750,7 +3772,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "rozas_timbres",
@@ -5101,7 +5123,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_electrica",
@@ -5138,7 +5160,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_electrica",
@@ -6216,7 +6238,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_teleco",
@@ -6253,7 +6275,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_teleco",
@@ -6705,8 +6727,8 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "/",
-      "estado_actual": "/",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Infraestructura vertical de servicios comunes.",
       "dependencias_cumplidas": [
@@ -6725,7 +6747,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -6742,6 +6764,191 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
+      "estado": "M",
+      "estado_actual": "M",
+      "categoria": "VIABLE",
+      "motivo": "Infraestructura vertical de servicios comunes.",
+      "dependencias_cumplidas": [
+        "Tabicado"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "tabicado",
+          "nombre": "Tabicado",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "03/12/2026"
+    },
+    {
+      "tarea_id": "montante_sscc",
+      "trabajo": "Montante de servicios comunes",
+      "trabajos_originales": [
+        "Montante de servicios comunes"
+      ],
+      "propiedad": "propio",
+      "ambito": "edificio",
+      "ambito_nombre": "Edificio general",
+      "orden_ejecucion": 50,
+      "fase_nombre": "Infraestructura",
+      "display_group": "montante_sscc",
+      "edificio": "PORTAL 1",
+      "planta": "2ª",
+      "unidad": "A",
+      "estado": "M",
+      "estado_actual": "M",
+      "categoria": "VIABLE",
+      "motivo": "Infraestructura vertical de servicios comunes.",
+      "dependencias_cumplidas": [
+        "Tabicado"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "tabicado",
+          "nombre": "Tabicado",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "01/12/2026"
+    },
+    {
+      "tarea_id": "montante_sscc",
+      "trabajo": "Montante de servicios comunes",
+      "trabajos_originales": [
+        "Montante de servicios comunes"
+      ],
+      "propiedad": "propio",
+      "ambito": "edificio",
+      "ambito_nombre": "Edificio general",
+      "orden_ejecucion": 50,
+      "fase_nombre": "Infraestructura",
+      "display_group": "montante_sscc",
+      "edificio": "PORTAL 1",
+      "planta": "2ª",
+      "unidad": "B",
+      "estado": "M",
+      "estado_actual": "M",
+      "categoria": "VIABLE",
+      "motivo": "Infraestructura vertical de servicios comunes.",
+      "dependencias_cumplidas": [
+        "Tabicado"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "tabicado",
+          "nombre": "Tabicado",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "01/12/2026"
+    },
+    {
+      "tarea_id": "montante_sscc",
+      "trabajo": "Montante de servicios comunes",
+      "trabajos_originales": [
+        "Montante de servicios comunes"
+      ],
+      "propiedad": "propio",
+      "ambito": "edificio",
+      "ambito_nombre": "Edificio general",
+      "orden_ejecucion": 50,
+      "fase_nombre": "Infraestructura",
+      "display_group": "montante_sscc",
+      "edificio": "PORTAL 1",
+      "planta": "3ª",
+      "unidad": "A",
+      "estado": "M",
+      "estado_actual": "M",
+      "categoria": "VIABLE",
+      "motivo": "Infraestructura vertical de servicios comunes.",
+      "dependencias_cumplidas": [
+        "Tabicado"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "tabicado",
+          "nombre": "Tabicado",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "03/12/2026"
+    },
+    {
+      "tarea_id": "montante_sscc",
+      "trabajo": "Montante de servicios comunes",
+      "trabajos_originales": [
+        "Montante de servicios comunes"
+      ],
+      "propiedad": "propio",
+      "ambito": "edificio",
+      "ambito_nombre": "Edificio general",
+      "orden_ejecucion": 50,
+      "fase_nombre": "Infraestructura",
+      "display_group": "montante_sscc",
+      "edificio": "PORTAL 1",
+      "planta": "3ª",
+      "unidad": "B",
+      "estado": "M",
+      "estado_actual": "M",
+      "categoria": "VIABLE",
+      "motivo": "Infraestructura vertical de servicios comunes.",
+      "dependencias_cumplidas": [
+        "Tabicado"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "tabicado",
+          "nombre": "Tabicado",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "03/12/2026"
+    },
+    {
+      "tarea_id": "montante_sscc",
+      "trabajo": "Montante de servicios comunes",
+      "trabajos_originales": [
+        "Montante de servicios comunes"
+      ],
+      "propiedad": "propio",
+      "ambito": "edificio",
+      "ambito_nombre": "Edificio general",
+      "orden_ejecucion": 50,
+      "fase_nombre": "Infraestructura",
+      "display_group": "montante_sscc",
+      "edificio": "PORTAL 1",
+      "planta": "4ª",
+      "unidad": "A (DPX)",
       "estado": "/",
       "estado_actual": "/",
       "categoria": "VIABLE",
@@ -6762,192 +6969,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
-    },
-    {
-      "tarea_id": "montante_sscc",
-      "trabajo": "Montante de servicios comunes",
-      "trabajos_originales": [
-        "Montante de servicios comunes"
-      ],
-      "propiedad": "propio",
-      "ambito": "edificio",
-      "ambito_nombre": "Edificio general",
-      "orden_ejecucion": 50,
-      "fase_nombre": "Infraestructura",
-      "display_group": "montante_sscc",
-      "edificio": "PORTAL 1",
-      "planta": "2ª",
-      "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Infraestructura vertical de servicios comunes.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "montante_sscc",
-      "trabajo": "Montante de servicios comunes",
-      "trabajos_originales": [
-        "Montante de servicios comunes"
-      ],
-      "propiedad": "propio",
-      "ambito": "edificio",
-      "ambito_nombre": "Edificio general",
-      "orden_ejecucion": 50,
-      "fase_nombre": "Infraestructura",
-      "display_group": "montante_sscc",
-      "edificio": "PORTAL 1",
-      "planta": "2ª",
-      "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Infraestructura vertical de servicios comunes.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "montante_sscc",
-      "trabajo": "Montante de servicios comunes",
-      "trabajos_originales": [
-        "Montante de servicios comunes"
-      ],
-      "propiedad": "propio",
-      "ambito": "edificio",
-      "ambito_nombre": "Edificio general",
-      "orden_ejecucion": 50,
-      "fase_nombre": "Infraestructura",
-      "display_group": "montante_sscc",
-      "edificio": "PORTAL 1",
-      "planta": "3ª",
-      "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Infraestructura vertical de servicios comunes.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "montante_sscc",
-      "trabajo": "Montante de servicios comunes",
-      "trabajos_originales": [
-        "Montante de servicios comunes"
-      ],
-      "propiedad": "propio",
-      "ambito": "edificio",
-      "ambito_nombre": "Edificio general",
-      "orden_ejecucion": 50,
-      "fase_nombre": "Infraestructura",
-      "display_group": "montante_sscc",
-      "edificio": "PORTAL 1",
-      "planta": "3ª",
-      "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Infraestructura vertical de servicios comunes.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "montante_sscc",
-      "trabajo": "Montante de servicios comunes",
-      "trabajos_originales": [
-        "Montante de servicios comunes"
-      ],
-      "propiedad": "propio",
-      "ambito": "edificio",
-      "ambito_nombre": "Edificio general",
-      "orden_ejecucion": 50,
-      "fase_nombre": "Infraestructura",
-      "display_group": "montante_sscc",
-      "edificio": "PORTAL 1",
-      "planta": "4ª",
-      "unidad": "A (DPX)",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Infraestructura vertical de servicios comunes.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -6964,8 +6986,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Infraestructura vertical de servicios comunes.",
       "dependencias_cumplidas": [
@@ -6984,7 +7006,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -7317,7 +7339,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -7354,7 +7376,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -7391,7 +7413,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -7428,7 +7450,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "montante_sscc",
@@ -7954,8 +7976,8 @@
       "edificio": "PORTAL 1",
       "planta": "2ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -7974,7 +7996,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -7991,8 +8013,8 @@
       "edificio": "PORTAL 1",
       "planta": "2ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -8011,7 +8033,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8028,8 +8050,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -8048,7 +8070,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8065,8 +8087,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -8085,7 +8107,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8102,8 +8124,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "A (DPX)",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -8122,7 +8144,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8139,8 +8161,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Abre el frente de zonas comunes.",
       "dependencias_cumplidas": [
@@ -8159,7 +8181,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8452,7 +8474,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8489,7 +8511,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8526,7 +8548,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -8563,7 +8585,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado_zzcc",
@@ -9101,7 +9123,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -9138,7 +9160,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -9175,7 +9197,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -9212,7 +9234,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -9249,7 +9271,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -9286,7 +9308,7 @@
         {
           "id": "tubeado_zzcc",
           "nombre": "Tubeado de zonas comunes",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -10510,60 +10532,6 @@
       "omitido_ultima": false,
       "forzado_entregado": false,
       "ultima_fecha": "14/10/2026"
-    },
-    {
-      "tarea_id": "suelo_radiante",
-      "trabajo": "Suelo radiante",
-      "trabajos_originales": [
-        "Suelo radiante"
-      ],
-      "propiedad": "coordinacion",
-      "ambito": "vivienda",
-      "ambito_nombre": "Viviendas",
-      "orden_ejecucion": 80,
-      "fase_nombre": "Obra previa",
-      "display_group": "suelo_radiante",
-      "edificio": "PORTAL 1",
-      "planta": "PB",
-      "unidad": "L.COMER 1",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de coordinación, no producción Sagarde.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "suelo_radiante",
-      "trabajo": "Suelo radiante",
-      "trabajos_originales": [
-        "Suelo radiante"
-      ],
-      "propiedad": "coordinacion",
-      "ambito": "vivienda",
-      "ambito_nombre": "Viviendas",
-      "orden_ejecucion": 80,
-      "fase_nombre": "Obra previa",
-      "display_group": "suelo_radiante",
-      "edificio": "PORTAL 1",
-      "planta": "PB",
-      "unidad": "L.COMER 2",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de coordinación, no producción Sagarde.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
     },
     {
       "tarea_id": "suelo_radiante",
@@ -12281,17 +12249,17 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "A (DPX)",
-      "estado": "/",
-      "estado_actual": "/",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "perfilado_pladur",
@@ -12308,17 +12276,17 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "perfilado_pladur",
@@ -13145,8 +13113,8 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "A (DPX)",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Habilita trabajos interiores.",
       "dependencias_cumplidas": [],
@@ -13155,7 +13123,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "primera_cara_pladur",
@@ -13172,17 +13140,17 @@
       "edificio": "PORTAL 1",
       "planta": "4ª",
       "unidad": "B",
-      "estado": "/",
-      "estado_actual": "/",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Habilita trabajos interiores.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "primera_cara_pladur",
@@ -14265,27 +14233,17 @@
       "edificio": "PORTAL 2",
       "planta": "3ª",
       "unidad": "A",
-      "estado": "/",
-      "estado_actual": "/",
-      "categoria": "VIABLE",
-      "motivo": "Caja o envolvente colocada; no equivale a cuadro mecanizado.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "cuadros_presentados",
@@ -14302,27 +14260,17 @@
       "edificio": "PORTAL 2",
       "planta": "3ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "VIABLE",
-      "motivo": "Caja o envolvente colocada; no equivale a cuadro mecanizado.",
-      "dependencias_cumplidas": [
-        "Tabicado"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tabicado",
-          "nombre": "Tabicado",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "cuadros_presentados",
@@ -15126,43 +15074,6 @@
         {
           "id": "primera_cara_pladur",
           "nombre": "Primeras caras de Pladur",
-          "estado": "Pendiente",
-          "minimo": 1.0,
-          "cumplida": false
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "tubeado",
-      "trabajo": "Tubeado interior",
-      "trabajos_originales": [
-        "Tubeado interior"
-      ],
-      "propiedad": "propio",
-      "ambito": "vivienda",
-      "ambito_nombre": "Viviendas",
-      "orden_ejecucion": 130,
-      "fase_nombre": "Instalación interior",
-      "display_group": "tubeado",
-      "edificio": "PORTAL 1",
-      "planta": "4ª",
-      "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Primeras caras de Pladur.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
-        "Primeras caras de Pladur"
-      ],
-      "dependencias_detalle": [
-        {
-          "id": "primera_cara_pladur",
-          "nombre": "Primeras caras de Pladur",
           "estado": "/",
           "minimo": 1.0,
           "cumplida": false
@@ -15186,6 +15097,43 @@
       "fase_nombre": "Instalación interior",
       "display_group": "tubeado",
       "edificio": "PORTAL 1",
+      "planta": "4ª",
+      "unidad": "B",
+      "estado": "",
+      "estado_actual": "Pendiente",
+      "categoria": "VIABLE",
+      "motivo": "Prepara los recorridos de la instalación.",
+      "dependencias_cumplidas": [
+        "Primeras caras de Pladur"
+      ],
+      "dependencias_bloqueantes": [],
+      "dependencias_detalle": [
+        {
+          "id": "primera_cara_pladur",
+          "nombre": "Primeras caras de Pladur",
+          "estado": "X",
+          "minimo": 1.0,
+          "cumplida": true
+        }
+      ],
+      "dependencias_sin_dato": [],
+      "omitido_ultima": false,
+      "forzado_entregado": false,
+      "ultima_fecha": "04/10/2026"
+    },
+    {
+      "tarea_id": "tubeado",
+      "trabajo": "Tubeado interior",
+      "trabajos_originales": [
+        "Tubeado interior"
+      ],
+      "propiedad": "propio",
+      "ambito": "vivienda",
+      "ambito_nombre": "Viviendas",
+      "orden_ejecucion": 130,
+      "fase_nombre": "Instalación interior",
+      "display_group": "tubeado",
+      "edificio": "PORTAL 1",
       "planta": "PB",
       "unidad": "L.COMER 1",
       "estado": "",
@@ -15926,8 +15874,8 @@
       "edificio": "PORTAL 3",
       "planta": "4ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Prepara los recorridos de la instalación.",
       "dependencias_cumplidas": [
@@ -15946,7 +15894,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "tubeado",
@@ -16000,8 +15948,8 @@
       "edificio": "PORTAL 3",
       "planta": "4ª",
       "unidad": "C (DPX)",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "BLOQUEADO",
       "motivo": "Dependencias pendientes: Primeras caras de Pladur.",
       "dependencias_cumplidas": [],
@@ -16020,7 +15968,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "cableado",
@@ -16064,27 +16012,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "VIABLE",
-      "motivo": "Cableado general; no incluye cableados especiales.",
-      "dependencias_cumplidas": [
-        "Tubeado interior"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tubeado",
-          "nombre": "Tubeado interior",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "cableado",
@@ -16434,27 +16372,17 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Cableado general; no incluye cableados especiales.",
-      "dependencias_cumplidas": [
-        "Tubeado interior"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tubeado",
-          "nombre": "Tubeado interior",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "cableado",
@@ -17163,7 +17091,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -17237,7 +17165,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -17262,27 +17190,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Cableado específico de telecomunicaciones.",
-      "dependencias_cumplidas": [
-        "Tubeado interior"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tubeado",
-          "nombre": "Tubeado interior",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "telecableado",
@@ -17299,27 +17217,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Cableado específico de telecomunicaciones.",
-      "dependencias_cumplidas": [
-        "Tubeado interior"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tubeado",
-          "nombre": "Tubeado interior",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "telecableado",
@@ -17669,27 +17577,17 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Cableado específico de telecomunicaciones.",
-      "dependencias_cumplidas": [
-        "Tubeado interior"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "tubeado",
-          "nombre": "Tubeado interior",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "telecableado",
@@ -18317,7 +18215,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -18391,7 +18289,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -19501,7 +19399,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -19575,7 +19473,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -20685,7 +20583,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -20759,7 +20657,7 @@
         {
           "id": "tubeado",
           "nombre": "Tubeado interior",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -20892,8 +20790,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Trabajo externo. Es recomendable completar cableados antes, pero no es una dependencia obligatoria para Pladur.",
       "dependencias_cumplidas": [],
@@ -20902,7 +20800,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "segunda_cara_pladur",
@@ -20919,8 +20817,8 @@
       "edificio": "PORTAL 1",
       "planta": "3ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Trabajo externo. Es recomendable completar cableados antes, pero no es una dependencia obligatoria para Pladur.",
       "dependencias_cumplidas": [],
@@ -20929,7 +20827,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "segunda_cara_pladur",
@@ -21442,7 +21340,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "segunda_cara_pladur",
@@ -21513,17 +21411,17 @@
       "edificio": "PORTAL 3",
       "planta": "3ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Trabajo externo. Es recomendable completar cableados antes, pero no es una dependencia obligatoria para Pladur.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "segunda_cara_pladur",
@@ -21540,8 +21438,8 @@
       "edificio": "PORTAL 3",
       "planta": "3ª",
       "unidad": "C",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Trabajo externo. Es recomendable completar cableados antes, pero no es una dependencia obligatoria para Pladur.",
       "dependencias_cumplidas": [],
@@ -21550,7 +21448,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "segunda_cara_pladur",
@@ -21648,27 +21546,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -21685,27 +21573,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -21808,7 +21686,7 @@
         {
           "id": "segunda_cara_pladur",
           "nombre": "Segundas caras de Pladur",
-          "estado": "Pendiente",
+          "estado": "/",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -21845,7 +21723,7 @@
         {
           "id": "segunda_cara_pladur",
           "nombre": "Segundas caras de Pladur",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -22018,8 +21896,8 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "M",
+      "estado_actual": "M",
       "categoria": "VIABLE",
       "motivo": "Libera el frente para pintura.",
       "dependencias_cumplidas": [
@@ -22038,7 +21916,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22055,27 +21933,17 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22092,8 +21960,8 @@
       "edificio": "PORTAL 2",
       "planta": "2ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Libera el frente para pintura.",
       "dependencias_cumplidas": [
@@ -22112,7 +21980,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22129,8 +21997,8 @@
       "edificio": "PORTAL 2",
       "planta": "2ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "VIABLE",
       "motivo": "Libera el frente para pintura.",
       "dependencias_cumplidas": [
@@ -22149,7 +22017,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22388,27 +22256,17 @@
       "edificio": "PORTAL 3",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22425,27 +22283,17 @@
       "edificio": "PORTAL 3",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22462,27 +22310,17 @@
       "edificio": "PORTAL 3",
       "planta": "1ª",
       "unidad": "C",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "VIABLE",
-      "motivo": "Libera el frente para pintura.",
-      "dependencias_cumplidas": [
-        "Segundas caras de Pladur"
-      ],
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
+      "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
-      "dependencias_detalle": [
-        {
-          "id": "segunda_cara_pladur",
-          "nombre": "Segundas caras de Pladur",
-          "estado": "X",
-          "minimo": 1.0,
-          "cumplida": true
-        }
-      ],
+      "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "20/11/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "doblar_cajas",
@@ -22649,19 +22487,19 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Segundas caras de Pladur.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Libera el frente para pintura.",
+      "dependencias_cumplidas": [
         "Segundas caras de Pladur"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "segunda_cara_pladur",
           "nombre": "Segundas caras de Pladur",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -22696,7 +22534,7 @@
         {
           "id": "segunda_cara_pladur",
           "nombre": "Segundas caras de Pladur",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         }
@@ -22871,19 +22709,19 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cableado eléctrico.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Cierra conexiones eléctricas.",
+      "dependencias_cumplidas": [
         "Cableado eléctrico"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "cableado",
           "nombre": "Cableado eléctrico",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -23241,19 +23079,19 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cableado eléctrico.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Cierra conexiones eléctricas.",
+      "dependencias_cumplidas": [
         "Cableado eléctrico"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "cableado",
           "nombre": "Cableado eléctrico",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -24129,19 +23967,19 @@
       "unidad": "A",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Telecableado.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Cierra conexiones de telecomunicaciones.",
+      "dependencias_cumplidas": [
         "Telecableado"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -24166,19 +24004,19 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Telecableado.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Cierra conexiones de telecomunicaciones.",
+      "dependencias_cumplidas": [
         "Telecableado"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -24536,19 +24374,19 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Telecableado.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Cierra conexiones de telecomunicaciones.",
+      "dependencias_cumplidas": [
         "Telecableado"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -26653,14 +26491,13 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cableado eléctrico.",
+      "categoria": "VIABLE",
+      "motivo": "No equivale a cuadros presentados ni a placas y tapas.",
       "dependencias_cumplidas": [
-        "Cuadros presentados"
-      ],
-      "dependencias_bloqueantes": [
+        "Cuadros presentados",
         "Cableado eléctrico"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "cuadros_presentados",
@@ -26672,9 +26509,9 @@
         {
           "id": "cableado",
           "nombre": "Cableado eléctrico",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -27109,14 +26946,13 @@
       "unidad": "B",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cableado eléctrico.",
+      "categoria": "VIABLE",
+      "motivo": "No equivale a cuadros presentados ni a placas y tapas.",
       "dependencias_cumplidas": [
-        "Cuadros presentados"
-      ],
-      "dependencias_bloqueantes": [
+        "Cuadros presentados",
         "Cableado eléctrico"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "cuadros_presentados",
@@ -27128,9 +26964,9 @@
         {
           "id": "cableado",
           "nombre": "Cableado eléctrico",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -27248,19 +27084,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cuadros presentados, Cableado eléctrico.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Cableado eléctrico.",
+      "dependencias_cumplidas": [
+        "Cuadros presentados"
+      ],
       "dependencias_bloqueantes": [
-        "Cuadros presentados",
         "Cableado eléctrico"
       ],
       "dependencias_detalle": [
         {
           "id": "cuadros_presentados",
           "nombre": "Cuadros presentados",
-          "estado": "/",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "cableado",
@@ -27293,19 +27130,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Cuadros presentados, Cableado eléctrico.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Cableado eléctrico.",
+      "dependencias_cumplidas": [
+        "Cuadros presentados"
+      ],
       "dependencias_bloqueantes": [
-        "Cuadros presentados",
         "Cableado eléctrico"
       ],
       "dependencias_detalle": [
         {
           "id": "cuadros_presentados",
           "nombre": "Cuadros presentados",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "cableado",
@@ -29003,8 +28841,8 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Condición de otro gremio.",
       "dependencias_cumplidas": [],
@@ -29013,7 +28851,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "techos",
@@ -29030,8 +28868,8 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
+      "estado": "/",
+      "estado_actual": "/",
       "categoria": "OTROS_GREMIOS",
       "motivo": "Condición de otro gremio.",
       "dependencias_cumplidas": [],
@@ -29040,7 +28878,7 @@
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "techos",
@@ -29948,17 +29786,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "enchapado",
@@ -29975,17 +29813,17 @@
       "edificio": "PORTAL 1",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "enchapado",
@@ -30218,17 +30056,17 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "A",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "04/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "enchapado",
@@ -30245,17 +30083,17 @@
       "edificio": "PORTAL 2",
       "planta": "1ª",
       "unidad": "B",
-      "estado": "M",
-      "estado_actual": "M",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Condición de otro gremio.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "27/11/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "enchapado",
@@ -31760,19 +31598,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -31805,19 +31644,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -32220,7 +32060,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -32255,19 +32095,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -32310,7 +32151,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "/",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -32355,7 +32196,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "/",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -32795,19 +32636,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -32840,19 +32682,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -32885,19 +32728,20 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
+        "Doblar cajas"
+      ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -33335,27 +33179,28 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Telecableado, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
         "Doblar cajas",
-        "Telecableado",
+        "Telecableado"
+      ],
+      "dependencias_bloqueantes": [
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -33388,27 +33233,28 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Telecableado, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
         "Doblar cajas",
-        "Telecableado",
+        "Telecableado"
+      ],
+      "dependencias_bloqueantes": [
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -33876,7 +33722,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "M",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -33918,27 +33764,28 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Telecableado, Pintura — primera mano.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
+      "dependencias_cumplidas": [
         "Doblar cajas",
-        "Telecableado",
+        "Telecableado"
+      ],
+      "dependencias_bloqueantes": [
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
           "nombre": "Telecableado",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "pintura_primera",
@@ -33982,7 +33829,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "/",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -34035,7 +33882,7 @@
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "/",
           "minimo": 1.0,
           "cumplida": false
         },
@@ -34554,21 +34401,21 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
       "dependencias_cumplidas": [
+        "Doblar cajas",
         "Telecableado"
       ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
@@ -34608,21 +34455,21 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
       "dependencias_cumplidas": [
+        "Doblar cajas",
         "Telecableado"
       ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
@@ -34662,21 +34509,21 @@
       "estado": "",
       "estado_actual": "Pendiente",
       "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
+      "motivo": "Dependencias pendientes: Pintura — primera mano.",
       "dependencias_cumplidas": [
+        "Doblar cajas",
         "Telecableado"
       ],
       "dependencias_bloqueantes": [
-        "Doblar cajas",
         "Pintura — primera mano"
       ],
       "dependencias_detalle": [
         {
           "id": "doblar_cajas",
           "nombre": "Doblar cajas",
-          "estado": "M",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         },
         {
           "id": "telecableado",
@@ -46402,17 +46249,17 @@
       "edificio": "PORTAL 2",
       "planta": "Zonas especiales",
       "unidad": "z_mvuud7be_9",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Sin separaciones no se inicia nada del resto en esa zona.",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "garaje_tabicado",
@@ -46726,17 +46573,17 @@
       "edificio": "PORTAL 2",
       "planta": "Zonas especiales",
       "unidad": "z_mvuud7be_9",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Depende solo de tabicado, nunca del tubeado de Sagarde (decisión de simplicidad, §4.1).",
+      "estado": "X",
+      "estado_actual": "X",
+      "categoria": "TERMINADO",
+      "motivo": "Terminado según la última confirmación válida.",
       "dependencias_cumplidas": [],
       "dependencias_bloqueantes": [],
       "dependencias_detalle": [],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
+      "ultima_fecha": "01/12/2026"
     },
     {
       "tarea_id": "garaje_lucido",
@@ -46980,33 +46827,6 @@
       "omitido_ultima": false,
       "forzado_entregado": false,
       "ultima_fecha": "04/10/2026"
-    },
-    {
-      "tarea_id": "garaje_falso_techo",
-      "trabajo": "Falso techo",
-      "trabajos_originales": [
-        "Falso techo"
-      ],
-      "propiedad": "externo",
-      "ambito": "zona_comun",
-      "ambito_nombre": "Zonas comunes",
-      "orden_ejecucion": 510,
-      "fase_nombre": "Obra civil",
-      "display_group": "garaje_falso_techo",
-      "edificio": "PORTAL 2",
-      "planta": "Zonas especiales",
-      "unidad": "z_mvuud7be_9",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "OTROS_GREMIOS",
-      "motivo": "Si aplica en esa zona (trasteros/cuartos técnicos/rellano); rama independiente de lucido.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [],
-      "dependencias_detalle": [],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
     },
     {
       "tarea_id": "garaje_falso_techo",
@@ -47385,25 +47205,25 @@
       "unidad": "z_mvuud7be_9",
       "estado": "/",
       "estado_actual": "/",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Tabicado (zona común).",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Ruta empotrada: va antes que el lucido en obra real, pero no depende de él (§4.1).",
+      "dependencias_cumplidas": [
         "Tabicado (zona común)"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "garaje_tabicado",
           "nombre": "Tabicado (zona común)",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
       "omitido_ultima": false,
       "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
+      "ultima_fecha": "03/12/2026"
     },
     {
       "tarea_id": "garaje_tubeado_emp",
@@ -48258,43 +48078,6 @@
       "orden_ejecucion": 530,
       "fase_nombre": "Instalación interior",
       "display_group": "garaje_tubeado_visto",
-      "edificio": "PORTAL 2",
-      "planta": "Zonas especiales",
-      "unidad": "z_mvuud7be_9",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Lucido.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
-        "Lucido"
-      ],
-      "dependencias_detalle": [
-        {
-          "id": "garaje_lucido",
-          "nombre": "Lucido",
-          "estado": "Pendiente",
-          "minimo": 1.0,
-          "cumplida": false
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
-    },
-    {
-      "tarea_id": "garaje_tubeado_visto",
-      "trabajo": "Tubeado visto",
-      "trabajos_originales": [
-        "Tubeado visto"
-      ],
-      "propiedad": "propio",
-      "ambito": "zona_comun",
-      "ambito_nombre": "Zonas comunes",
-      "orden_ejecucion": 530,
-      "fase_nombre": "Instalación interior",
-      "display_group": "garaje_tubeado_visto",
       "edificio": "PORTAL 3",
       "planta": "Zonas especiales",
       "unidad": "z_muk5aao6_47",
@@ -48702,43 +48485,6 @@
       "orden_ejecucion": 535,
       "fase_nombre": "Instalación interior",
       "display_group": "garaje_cableado_visto",
-      "edificio": "PORTAL 2",
-      "planta": "Zonas especiales",
-      "unidad": "z_mvuud7be_9",
-      "estado": "",
-      "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Tubeado visto.",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
-        "Tubeado visto"
-      ],
-      "dependencias_detalle": [
-        {
-          "id": "garaje_tubeado_visto",
-          "nombre": "Tubeado visto",
-          "estado": "Pendiente",
-          "minimo": 1.0,
-          "cumplida": false
-        }
-      ],
-      "dependencias_sin_dato": [],
-      "omitido_ultima": false,
-      "forzado_entregado": false,
-      "ultima_fecha": "30/10/2026"
-    },
-    {
-      "tarea_id": "garaje_cableado_visto",
-      "trabajo": "Cableado visto",
-      "trabajos_originales": [
-        "Cableado visto"
-      ],
-      "propiedad": "propio",
-      "ambito": "zona_comun",
-      "ambito_nombre": "Zonas comunes",
-      "orden_ejecucion": 535,
-      "fase_nombre": "Instalación interior",
-      "display_group": "garaje_cableado_visto",
       "edificio": "PORTAL 3",
       "planta": "Zonas especiales",
       "unidad": "z_muk5aao6_47",
@@ -50225,19 +49971,19 @@
       "unidad": "z_mvuud7be_9",
       "estado": "",
       "estado_actual": "Pendiente",
-      "categoria": "BLOQUEADO",
-      "motivo": "Dependencias pendientes: Tabicado (zona común).",
-      "dependencias_cumplidas": [],
-      "dependencias_bloqueantes": [
+      "categoria": "VIABLE",
+      "motivo": "Desde el cuadro general de la zona. Todo cuadro lo lleva, sea o no nuestro por dentro.",
+      "dependencias_cumplidas": [
         "Tabicado (zona común)"
       ],
+      "dependencias_bloqueantes": [],
       "dependencias_detalle": [
         {
           "id": "garaje_tabicado",
           "nombre": "Tabicado (zona común)",
-          "estado": "Pendiente",
+          "estado": "X",
           "minimo": 1.0,
-          "cumplida": false
+          "cumplida": true
         }
       ],
       "dependencias_sin_dato": [],
@@ -53035,42 +52781,42 @@
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "A (DPX)",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
@@ -53248,7 +52994,7 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 32,
-      "estado_actual": "/: 2 · Pendiente: 14 · X: 16",
+      "estado_actual": "/: 8 · Pendiente: 8 · X: 16",
       "resumen_categorias": {
         "VIABLE": 14,
         "TERMINADO": 16,
@@ -53804,56 +53550,56 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "/",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "/",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "A (DPX)",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
@@ -54052,7 +53798,7 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 35,
-      "estado_actual": "M: 8 · /: 4 · Pendiente: 11 · X: 12",
+      "estado_actual": "M: 14 · /: 4 · Pendiente: 5 · X: 12",
       "resumen_categorias": {
         "VIABLE": 19,
         "BLOQUEADO": 4,
@@ -54086,42 +53832,42 @@
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "2ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "A (DPX)",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
@@ -54320,7 +54066,7 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 35,
-      "estado_actual": "M: 6 · /: 2 · Pendiente: 11 · X: 16",
+      "estado_actual": "M: 12 · /: 2 · Pendiente: 5 · X: 16",
       "resumen_categorias": {
         "VIABLE": 15,
         "BLOQUEADO": 4,
@@ -54705,15 +54451,15 @@
           "edificio": "PORTAL 2",
           "planta": "3ª",
           "unidad": "A",
-          "estado": "/",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
@@ -54855,10 +54601,10 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 35,
-      "estado_actual": "M: 1 · /: 1 · Pendiente: 14 · X: 19",
+      "estado_actual": "Pendiente: 14 · X: 21",
       "resumen_categorias": {
-        "TERMINADO": 19,
-        "VIABLE": 10,
+        "TERMINADO": 21,
+        "VIABLE": 8,
         "BLOQUEADO": 6
       },
       "motivo": "Caja o envolvente colocada; no equivale a cuadro mecanizado. Dependencias pendientes: Tabicado. Terminado según la última confirmación válida.",
@@ -54925,7 +54671,7 @@
           "planta": "4ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
@@ -55099,7 +54845,7 @@
           "edificio": "PORTAL 3",
           "planta": "4ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
@@ -55113,7 +54859,7 @@
           "edificio": "PORTAL 3",
           "planta": "4ª",
           "unidad": "C (DPX)",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "BLOQUEADO"
         }
       ],
@@ -55123,11 +54869,11 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 35,
-      "estado_actual": "Pendiente: 14 · X: 21",
+      "estado_actual": "M: 2 · Pendiente: 12 · X: 21",
       "resumen_categorias": {
         "TERMINADO": 21,
-        "BLOQUEADO": 11,
-        "VIABLE": 3
+        "BLOQUEADO": 10,
+        "VIABLE": 4
       },
       "motivo": "Dependencias pendientes: Primeras caras de Pladur. Prepara los recorridos de la instalación. Terminado según la última confirmación válida.",
       "orden_inventario": 8
@@ -55150,8 +54896,8 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -55220,8 +54966,8 @@
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
@@ -55391,10 +55137,10 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 35,
-      "estado_actual": "M: 2 · Pendiente: 26 · X: 7",
+      "estado_actual": "M: 1 · Pendiente: 25 · X: 9",
       "resumen_categorias": {
-        "TERMINADO": 7,
-        "VIABLE": 14,
+        "TERMINADO": 9,
+        "VIABLE": 12,
         "BLOQUEADO": 14
       },
       "motivo": "Cableado general; no incluye cableados especiales. Dependencias pendientes: Tubeado interior. Terminado según la última confirmación válida.",
@@ -55411,15 +55157,15 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -55488,8 +55234,8 @@
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
@@ -55638,11 +55384,11 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 32,
-      "estado_actual": "Pendiente: 29 · X: 3",
+      "estado_actual": "Pendiente: 26 · X: 6",
       "resumen_categorias": {
-        "VIABLE": 18,
-        "BLOQUEADO": 11,
-        "TERMINADO": 3
+        "TERMINADO": 6,
+        "VIABLE": 15,
+        "BLOQUEADO": 11
       },
       "motivo": "Cableado específico de telecomunicaciones. Dependencias pendientes: Tubeado interior. Terminado según la última confirmación válida.",
       "orden_inventario": 10
@@ -56150,15 +55896,15 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -56220,28 +55966,28 @@
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
           "planta": "2ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 2",
           "planta": "2ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "VIABLE"
         },
         {
@@ -56290,22 +56036,22 @@
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
           "planta": "1ª",
           "unidad": "C",
-          "estado": "M",
-          "categoria": "VIABLE"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
@@ -56340,7 +56086,7 @@
           "planta": "3ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 3",
@@ -56377,12 +56123,13 @@
       "seccion": "VIABLE",
       "seccion_nombre": "Tajos viables",
       "n_ubicaciones": 32,
-      "estado_actual": "M: 3 · Pendiente: 29",
+      "estado_actual": "M: 1 · /: 2 · Pendiente: 23 · X: 6",
       "resumen_categorias": {
-        "VIABLE": 13,
-        "BLOQUEADO": 19
+        "TERMINADO": 6,
+        "VIABLE": 8,
+        "BLOQUEADO": 18
       },
-      "motivo": "Dependencias pendientes: Segundas caras de Pladur. Libera el frente para pintura.",
+      "motivo": "Dependencias pendientes: Segundas caras de Pladur. Libera el frente para pintura. Terminado según la última confirmación válida.",
       "orden_inventario": 13
     },
     {
@@ -56404,7 +56151,7 @@
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
@@ -56474,7 +56221,7 @@
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 2",
@@ -56646,8 +56393,8 @@
       "n_ubicaciones": 35,
       "estado_actual": "Pendiente: 35",
       "resumen_categorias": {
-        "VIABLE": 7,
-        "BLOQUEADO": 28
+        "VIABLE": 9,
+        "BLOQUEADO": 26
       },
       "motivo": "Cierra conexiones eléctricas. Dependencias pendientes: Cableado eléctrico.",
       "orden_inventario": 14
@@ -56664,14 +56411,14 @@
           "planta": "1ª",
           "unidad": "A",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
@@ -56741,7 +56488,7 @@
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 2",
@@ -56913,8 +56660,8 @@
       "n_ubicaciones": 35,
       "estado_actual": "Pendiente: 35",
       "resumen_categorias": {
-        "BLOQUEADO": 32,
-        "VIABLE": 3
+        "VIABLE": 6,
+        "BLOQUEADO": 29
       },
       "motivo": "Cierra conexiones de telecomunicaciones. Dependencias pendientes: Telecableado.",
       "orden_inventario": 15
@@ -57184,7 +56931,7 @@
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 1",
@@ -57254,7 +57001,7 @@
           "planta": "1ª",
           "unidad": "B",
           "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
+          "categoria": "VIABLE"
         },
         {
           "edificio": "PORTAL 2",
@@ -57405,8 +57152,8 @@
       "n_ubicaciones": 32,
       "estado_actual": "Pendiente: 32",
       "resumen_categorias": {
-        "VIABLE": 7,
-        "BLOQUEADO": 25
+        "VIABLE": 9,
+        "BLOQUEADO": 23
       },
       "motivo": "Dependencias pendientes: Cableado eléctrico. Dependencias pendientes: Cuadros presentados, Cableado eléctrico. No equivale a cuadros presentados ni a placas y tapas.",
       "orden_inventario": 17
@@ -57494,6 +57241,113 @@
       },
       "motivo": "Base física del pararrayos; nada del pararrayos avanza sin esto.",
       "orden_inventario": 20
+    },
+    {
+      "grupo_id": "garaje_tubeado_emp",
+      "trabajo": "Tubeado empotrado",
+      "propiedad": "propio",
+      "orden_ejecucion": 520,
+      "fase_nombre": "Instalación interior",
+      "ubicaciones": [
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4v5m3_40",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4v7wp_41",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4xw6v_42",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_mv84bl2d_9",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qj3k_33",
+          "estado": "M",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qkov_34",
+          "estado": "/",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qr18_36",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qu6x_37",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk51fcr_43",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_mvuud7be_9",
+          "estado": "/",
+          "categoria": "VIABLE"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk5aao6_47",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk5ao5z_48",
+          "estado": "M",
+          "categoria": "BLOQUEADO"
+        }
+      ],
+      "subtajos": [
+        "Tubeado empotrado"
+      ],
+      "seccion": "VIABLE",
+      "seccion_nombre": "Tajos viables",
+      "n_ubicaciones": 12,
+      "estado_actual": "M: 2 · /: 2 · Pendiente: 7 · X: 1",
+      "resumen_categorias": {
+        "BLOQUEADO": 10,
+        "VIABLE": 1,
+        "TERMINADO": 1
+      },
+      "motivo": "Dependencias pendientes: Tabicado (zona común). Ruta empotrada: va antes que el lucido en obra real, pero no depende de él (§4.1). Terminado según la última confirmación válida.",
+      "orden_inventario": 21
     },
     {
       "grupo_id": "garaje_cableado_emp",
@@ -57599,7 +57453,92 @@
         "VIABLE": 1
       },
       "motivo": "Cableado de circuitos de la ruta empotrada de la zona. Dependencias pendientes: Tubeado empotrado.",
-      "orden_inventario": 21
+      "orden_inventario": 22
+    },
+    {
+      "grupo_id": "garaje_cuadro_tubeado_cableado",
+      "trabajo": "Tubeado y cableado hasta cuadro secundario",
+      "propiedad": "propio",
+      "orden_ejecucion": 580,
+      "fase_nombre": "Cuadros",
+      "ubicaciones": [
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4v5m3_40",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4xw6v_42",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "Zonas especiales",
+          "unidad": "z_mv84bl2d_9",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qj3k_33",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qkov_34",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk4qu6x_37",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk51fcr_43",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "Zonas especiales",
+          "unidad": "z_mvuud7be_9",
+          "estado": "Pendiente",
+          "categoria": "VIABLE"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "Zonas especiales",
+          "unidad": "z_muk5ao5z_48",
+          "estado": "Pendiente",
+          "categoria": "BLOQUEADO"
+        }
+      ],
+      "subtajos": [
+        "Tubeado y cableado hasta cuadro secundario"
+      ],
+      "seccion": "VIABLE",
+      "seccion_nombre": "Tajos viables",
+      "n_ubicaciones": 9,
+      "estado_actual": "Pendiente: 9",
+      "resumen_categorias": {
+        "BLOQUEADO": 8,
+        "VIABLE": 1
+      },
+      "motivo": "Dependencias pendientes: Tabicado (zona común). Desde el cuadro general de la zona. Todo cuadro lo lleva, sea o no nuestro por dentro.",
+      "orden_inventario": 23
     },
     {
       "grupo_id": "mecanizado",
@@ -57864,8 +57803,8 @@
       "resumen_categorias": {
         "BLOQUEADO": 35
       },
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano.",
-      "orden_inventario": 22
+      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano. Dependencias pendientes: Pintura — primera mano.",
+      "orden_inventario": 24
     },
     {
       "grupo_id": "telemecanizado",
@@ -58130,8 +58069,8 @@
       "resumen_categorias": {
         "BLOQUEADO": 35
       },
-      "motivo": "Dependencias pendientes: Doblar cajas, Pintura — primera mano. Dependencias pendientes: Doblar cajas, Telecableado, Pintura — primera mano.",
-      "orden_inventario": 23
+      "motivo": "Dependencias pendientes: Doblar cajas, Telecableado, Pintura — primera mano. Dependencias pendientes: Pintura — primera mano.",
+      "orden_inventario": 25
     },
     {
       "grupo_id": "placas_tapas",
@@ -58397,7 +58336,7 @@
         "BLOQUEADO": 35
       },
       "motivo": "Dependencias pendientes: Pintura — segunda mano, Mecanizado eléctrico, Telemecanizado, Cuadro mecanizado.",
-      "orden_inventario": 24
+      "orden_inventario": 26
     },
     {
       "grupo_id": "apliques",
@@ -58642,7 +58581,7 @@
         "BLOQUEADO": 32
       },
       "motivo": "Dependencias pendientes: Fachada terminada.",
-      "orden_inventario": 25
+      "orden_inventario": 27
     },
     {
       "grupo_id": "agujeros_iluminacion_zzcc",
@@ -58908,7 +58847,7 @@
         "BLOQUEADO": 35
       },
       "motivo": "Dependencias pendientes: Techos de zonas comunes.",
-      "orden_inventario": 26
+      "orden_inventario": 28
     },
     {
       "grupo_id": "casquillos_bombillas",
@@ -59174,7 +59113,7 @@
         "BLOQUEADO": 35
       },
       "motivo": "Dependencias pendientes: Pintura — segunda mano, Cuadro mecanizado, Derivación individual.",
-      "orden_inventario": 27
+      "orden_inventario": 29
     },
     {
       "grupo_id": "iluminacion_rellanos",
@@ -59440,7 +59379,7 @@
         "BLOQUEADO": 35
       },
       "motivo": "Dependencias pendientes: Pintura de zonas comunes.",
-      "orden_inventario": 28
+      "orden_inventario": 30
     },
     {
       "grupo_id": "fv_paneles_cableado",
@@ -59468,7 +59407,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Instalación de paneles fotovoltaicos.",
-      "orden_inventario": 29
+      "orden_inventario": 31
     },
     {
       "grupo_id": "fv_paneles_tierra",
@@ -59496,7 +59435,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Cableado de paneles fotovoltaicos.",
-      "orden_inventario": 30
+      "orden_inventario": 32
     },
     {
       "grupo_id": "fv_strings_cableado",
@@ -59524,7 +59463,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Tierra de paneles fotovoltaicos.",
-      "orden_inventario": 31
+      "orden_inventario": 33
     },
     {
       "grupo_id": "fv_equipos_protecciones",
@@ -59552,7 +59491,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Cableado de strings hasta equipos.",
-      "orden_inventario": 32
+      "orden_inventario": 34
     },
     {
       "grupo_id": "fv_puesta_marcha",
@@ -59580,7 +59519,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Instalación de equipos y protecciones.",
-      "orden_inventario": 33
+      "orden_inventario": 35
     },
     {
       "grupo_id": "cub_antena_instalacion",
@@ -59608,7 +59547,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Colocación de soporte de antena.",
-      "orden_inventario": 34
+      "orden_inventario": 36
     },
     {
       "grupo_id": "cub_pararrayos_instalacion",
@@ -59636,7 +59575,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Colocación de soporte de pararrayos.",
-      "orden_inventario": 35
+      "orden_inventario": 37
     },
     {
       "grupo_id": "cub_antena_cableado",
@@ -59664,7 +59603,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Instalación de antena.",
-      "orden_inventario": 36
+      "orden_inventario": 38
     },
     {
       "grupo_id": "cub_pararrayos_cableado",
@@ -59692,7 +59631,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Instalación de pararrayos.",
-      "orden_inventario": 37
+      "orden_inventario": 39
     },
     {
       "grupo_id": "cub_antena_tierra",
@@ -59720,113 +59659,7 @@
         "BLOQUEADO": 1
       },
       "motivo": "Dependencias pendientes: Cableado de antena.",
-      "orden_inventario": 38
-    },
-    {
-      "grupo_id": "garaje_tubeado_emp",
-      "trabajo": "Tubeado empotrado",
-      "propiedad": "propio",
-      "orden_ejecucion": 520,
-      "fase_nombre": "Instalación interior",
-      "ubicaciones": [
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4v5m3_40",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4v7wp_41",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4xw6v_42",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_mv84bl2d_9",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qj3k_33",
-          "estado": "M",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qkov_34",
-          "estado": "/",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qr18_36",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qu6x_37",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk51fcr_43",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_mvuud7be_9",
-          "estado": "/",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk5aao6_47",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk5ao5z_48",
-          "estado": "M",
-          "categoria": "BLOQUEADO"
-        }
-      ],
-      "subtajos": [
-        "Tubeado empotrado"
-      ],
-      "seccion": "BLOQUEADO",
-      "seccion_nombre": "Tajos bloqueados",
-      "n_ubicaciones": 12,
-      "estado_actual": "M: 2 · /: 2 · Pendiente: 7 · X: 1",
-      "resumen_categorias": {
-        "BLOQUEADO": 11,
-        "TERMINADO": 1
-      },
-      "motivo": "Dependencias pendientes: Tabicado (zona común). Terminado según la última confirmación válida.",
-      "orden_inventario": 39
+      "orden_inventario": 40
     },
     {
       "grupo_id": "garaje_tubeado_visto",
@@ -59899,13 +59732,6 @@
           "categoria": "BLOQUEADO"
         },
         {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
           "edificio": "PORTAL 3",
           "planta": "Zonas especiales",
           "unidad": "z_muk5aao6_47",
@@ -59925,13 +59751,13 @@
       ],
       "seccion": "BLOQUEADO",
       "seccion_nombre": "Tajos bloqueados",
-      "n_ubicaciones": 12,
-      "estado_actual": "Pendiente: 12",
+      "n_ubicaciones": 11,
+      "estado_actual": "Pendiente: 11",
       "resumen_categorias": {
-        "BLOQUEADO": 12
+        "BLOQUEADO": 11
       },
       "motivo": "Dependencias pendientes: Lucido.",
-      "orden_inventario": 40
+      "orden_inventario": 41
     },
     {
       "grupo_id": "garaje_cableado_visto",
@@ -60004,13 +59830,6 @@
           "categoria": "BLOQUEADO"
         },
         {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
           "edificio": "PORTAL 3",
           "planta": "Zonas especiales",
           "unidad": "z_muk5aao6_47",
@@ -60030,13 +59849,13 @@
       ],
       "seccion": "BLOQUEADO",
       "seccion_nombre": "Tajos bloqueados",
-      "n_ubicaciones": 12,
-      "estado_actual": "Pendiente: 12",
+      "n_ubicaciones": 11,
+      "estado_actual": "Pendiente: 11",
       "resumen_categorias": {
-        "BLOQUEADO": 12
+        "BLOQUEADO": 11
       },
       "motivo": "Dependencias pendientes: Tubeado visto.",
-      "orden_inventario": 41
+      "orden_inventario": 42
     },
     {
       "grupo_id": "garaje_alum_fijo_coloc_recinto",
@@ -60134,7 +59953,7 @@
         "BLOQUEADO": 11
       },
       "motivo": "Dependencias pendientes: Pintura (recintos) — 1ª mano.",
-      "orden_inventario": 42
+      "orden_inventario": 43
     },
     {
       "grupo_id": "garaje_enchufe_coloc",
@@ -60239,90 +60058,6 @@
         "BLOQUEADO": 12
       },
       "motivo": "Dependencias pendientes: Pintura (recintos) — 1ª mano.",
-      "orden_inventario": 43
-    },
-    {
-      "grupo_id": "garaje_cuadro_tubeado_cableado",
-      "trabajo": "Tubeado y cableado hasta cuadro secundario",
-      "propiedad": "propio",
-      "orden_ejecucion": 580,
-      "fase_nombre": "Cuadros",
-      "ubicaciones": [
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4v5m3_40",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4xw6v_42",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "Zonas especiales",
-          "unidad": "z_mv84bl2d_9",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qj3k_33",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qkov_34",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk4qu6x_37",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk51fcr_43",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "Zonas especiales",
-          "unidad": "z_muk5ao5z_48",
-          "estado": "Pendiente",
-          "categoria": "BLOQUEADO"
-        }
-      ],
-      "subtajos": [
-        "Tubeado y cableado hasta cuadro secundario"
-      ],
-      "seccion": "BLOQUEADO",
-      "seccion_nombre": "Tajos bloqueados",
-      "n_ubicaciones": 9,
-      "estado_actual": "Pendiente: 9",
-      "resumen_categorias": {
-        "BLOQUEADO": 9
-      },
-      "motivo": "Dependencias pendientes: Tabicado (zona común).",
       "orden_inventario": 44
     },
     {
@@ -61118,252 +60853,6 @@
       "orden_inventario": 51
     },
     {
-      "grupo_id": "suelo_radiante",
-      "trabajo": "Suelo radiante",
-      "propiedad": "coordinacion",
-      "orden_ejecucion": 80,
-      "fase_nombre": "Obra previa",
-      "ubicaciones": [
-        {
-          "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "1ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "2ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "2ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "3ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "3ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "4ª",
-          "unidad": "A (DPX)",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "4ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "PB",
-          "unidad": "L.COMER 1",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
-        },
-        {
-          "edificio": "PORTAL 1",
-          "planta": "PB",
-          "unidad": "L.COMER 2",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "1ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "1ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "2ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "2ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "3ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "3ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "4ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "4ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "DUPLX ATICO",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 2",
-          "planta": "DUPLX ATICO",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "1ª",
-          "unidad": "C",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "2ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "2ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "2ª",
-          "unidad": "C",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "3ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "3ª",
-          "unidad": "B",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "3ª",
-          "unidad": "C",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "4ª",
-          "unidad": "A",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "4ª",
-          "unidad": "B (DPX)",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        },
-        {
-          "edificio": "PORTAL 3",
-          "planta": "4ª",
-          "unidad": "C (DPX)",
-          "estado": "X",
-          "categoria": "TERMINADO"
-        }
-      ],
-      "subtajos": [
-        "Suelo radiante"
-      ],
-      "seccion": "OTROS_GREMIOS",
-      "seccion_nombre": "Otros gremios e interferencias",
-      "n_ubicaciones": 32,
-      "estado_actual": "Pendiente: 2 · X: 30",
-      "resumen_categorias": {
-        "TERMINADO": 30,
-        "OTROS_GREMIOS": 2
-      },
-      "motivo": "Condición de coordinación, no producción Sagarde. Terminado según la última confirmación válida.",
-      "orden_inventario": 52
-    },
-    {
       "grupo_id": "suelo_recrecido",
       "trabajo": "Suelo recrecido",
       "propiedad": "externo",
@@ -61628,7 +61117,7 @@
         "OTROS_GREMIOS": 5
       },
       "motivo": "Condición de otro gremio. Terminado según la última confirmación válida.",
-      "orden_inventario": 53
+      "orden_inventario": 52
     },
     {
       "grupo_id": "perfilado_pladur",
@@ -61683,15 +61172,15 @@
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "A (DPX)",
-          "estado": "/",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -61868,13 +61357,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 32,
-      "estado_actual": "M: 3 · /: 3 · Pendiente: 2 · X: 24",
+      "estado_actual": "M: 2 · /: 2 · Pendiente: 2 · X: 26",
       "resumen_categorias": {
-        "TERMINADO": 24,
-        "OTROS_GREMIOS": 8
+        "TERMINADO": 26,
+        "OTROS_GREMIOS": 6
       },
       "motivo": "Condición de otro gremio. Terminado según la última confirmación válida.",
-      "orden_inventario": 54
+      "orden_inventario": 53
     },
     {
       "grupo_id": "primera_cara_pladur",
@@ -61929,15 +61418,15 @@
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "A (DPX)",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "OTROS_GREMIOS"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "4ª",
           "unidad": "B",
-          "estado": "/",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -62114,13 +61603,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 32,
-      "estado_actual": "M: 2 · /: 1 · Pendiente: 5 · X: 24",
+      "estado_actual": "M: 2 · /: 1 · Pendiente: 4 · X: 25",
       "resumen_categorias": {
-        "TERMINADO": 24,
-        "OTROS_GREMIOS": 8
+        "TERMINADO": 25,
+        "OTROS_GREMIOS": 7
       },
       "motivo": "Habilita trabajos interiores. Terminado según la última confirmación válida.",
-      "orden_inventario": 55
+      "orden_inventario": 54
     },
     {
       "grupo_id": "segunda_cara_pladur",
@@ -62161,14 +61650,14 @@
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "OTROS_GREMIOS"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "OTROS_GREMIOS"
         },
         {
@@ -62322,14 +61811,14 @@
           "edificio": "PORTAL 3",
           "planta": "3ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
           "planta": "3ª",
           "unidad": "C",
-          "estado": "Pendiente",
+          "estado": "M",
           "categoria": "OTROS_GREMIOS"
         },
         {
@@ -62360,13 +61849,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 32,
-      "estado_actual": "M: 2 · Pendiente: 17 · X: 13",
+      "estado_actual": "M: 4 · /: 1 · Pendiente: 13 · X: 14",
       "resumen_categorias": {
-        "TERMINADO": 13,
-        "OTROS_GREMIOS": 19
+        "TERMINADO": 14,
+        "OTROS_GREMIOS": 18
       },
       "motivo": "Terminado según la última confirmación válida. Trabajo externo. Es recomendable completar cableados antes, pero no es una dependencia obligatoria para Pladur.",
-      "orden_inventario": 56
+      "orden_inventario": 55
     },
     {
       "grupo_id": "techos_zzcc",
@@ -62632,7 +62121,7 @@
         "OTROS_GREMIOS": 35
       },
       "motivo": "Condición de otro gremio. Habilita los agujeros de iluminación en ZZCC.",
-      "orden_inventario": 57
+      "orden_inventario": 56
     },
     {
       "grupo_id": "techos",
@@ -62645,14 +62134,14 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "OTROS_GREMIOS"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
+          "estado": "/",
           "categoria": "OTROS_GREMIOS"
         },
         {
@@ -62893,12 +62382,12 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 35,
-      "estado_actual": "/: 3 · Pendiente: 32",
+      "estado_actual": "/: 5 · Pendiente: 30",
       "resumen_categorias": {
         "OTROS_GREMIOS": 35
       },
       "motivo": "Condición de otro gremio.",
-      "orden_inventario": 58
+      "orden_inventario": 57
     },
     {
       "grupo_id": "enchapado",
@@ -62911,15 +62400,15 @@
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 1",
@@ -62981,15 +62470,15 @@
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "A",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
           "planta": "1ª",
           "unidad": "B",
-          "estado": "M",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 2",
@@ -63138,13 +62627,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 32,
-      "estado_actual": "M: 1 · Pendiente: 28 · X: 3",
+      "estado_actual": "Pendiente: 25 · X: 7",
       "resumen_categorias": {
-        "OTROS_GREMIOS": 29,
-        "TERMINADO": 3
+        "TERMINADO": 7,
+        "OTROS_GREMIOS": 25
       },
       "motivo": "Condición de otro gremio. Terminado según la última confirmación válida.",
-      "orden_inventario": 59
+      "orden_inventario": 58
     },
     {
       "grupo_id": "pintura",
@@ -63656,7 +63145,7 @@
         "OTROS_GREMIOS": 70
       },
       "motivo": "Condición obligatoria para placas, tapas y luminarias finales. Permite iniciar mecanizado y telemecanizado.",
-      "orden_inventario": 60
+      "orden_inventario": 59
     },
     {
       "grupo_id": "fachada_terminada",
@@ -63901,7 +63390,7 @@
         "OTROS_GREMIOS": 32
       },
       "motivo": "Condición para remates exteriores.",
-      "orden_inventario": 61
+      "orden_inventario": 60
     },
     {
       "grupo_id": "pintura_zzcc",
@@ -64167,7 +63656,7 @@
         "OTROS_GREMIOS": 35
       },
       "motivo": "Condición de otro gremio. Habilita la colocación de luminarias en ZZCC.",
-      "orden_inventario": 62
+      "orden_inventario": 61
     },
     {
       "grupo_id": "garaje_tabicado",
@@ -64243,8 +63732,8 @@
           "edificio": "PORTAL 2",
           "planta": "Zonas especiales",
           "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
@@ -64267,13 +63756,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 12,
-      "estado_actual": "M: 5 · /: 5 · Pendiente: 1 · X: 1",
+      "estado_actual": "M: 5 · /: 5 · X: 2",
       "resumen_categorias": {
-        "OTROS_GREMIOS": 11,
-        "TERMINADO": 1
+        "OTROS_GREMIOS": 10,
+        "TERMINADO": 2
       },
       "motivo": "Sin separaciones no se inicia nada del resto en esa zona. Terminado según la última confirmación válida.",
-      "orden_inventario": 63
+      "orden_inventario": 62
     },
     {
       "grupo_id": "garaje_lucido",
@@ -64349,8 +63838,8 @@
           "edificio": "PORTAL 2",
           "planta": "Zonas especiales",
           "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
+          "estado": "X",
+          "categoria": "TERMINADO"
         },
         {
           "edificio": "PORTAL 3",
@@ -64373,12 +63862,13 @@
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
       "n_ubicaciones": 12,
-      "estado_actual": "Pendiente: 12",
+      "estado_actual": "Pendiente: 11 · X: 1",
       "resumen_categorias": {
-        "OTROS_GREMIOS": 12
+        "OTROS_GREMIOS": 11,
+        "TERMINADO": 1
       },
-      "motivo": "Depende solo de tabicado, nunca del tubeado de Sagarde (decisión de simplicidad, §4.1).",
-      "orden_inventario": 64
+      "motivo": "Depende solo de tabicado, nunca del tubeado de Sagarde (decisión de simplicidad, §4.1). Terminado según la última confirmación válida.",
+      "orden_inventario": 63
     },
     {
       "grupo_id": "garaje_falso_techo",
@@ -64437,13 +63927,6 @@
           "categoria": "OTROS_GREMIOS"
         },
         {
-          "edificio": "PORTAL 2",
-          "planta": "Zonas especiales",
-          "unidad": "z_mvuud7be_9",
-          "estado": "Pendiente",
-          "categoria": "OTROS_GREMIOS"
-        },
-        {
           "edificio": "PORTAL 3",
           "planta": "Zonas especiales",
           "unidad": "z_muk5ao5z_48",
@@ -64456,13 +63939,13 @@
       ],
       "seccion": "OTROS_GREMIOS",
       "seccion_nombre": "Otros gremios e interferencias",
-      "n_ubicaciones": 9,
-      "estado_actual": "Pendiente: 9",
+      "n_ubicaciones": 8,
+      "estado_actual": "Pendiente: 8",
       "resumen_categorias": {
-        "OTROS_GREMIOS": 9
+        "OTROS_GREMIOS": 8
       },
       "motivo": "Si aplica en esa zona (trasteros/cuartos técnicos/rellano); rama independiente de lucido.",
-      "orden_inventario": 65
+      "orden_inventario": 64
     },
     {
       "grupo_id": "garaje_pintura",
@@ -64638,6 +64121,237 @@
         "OTROS_GREMIOS": 22
       },
       "motivo": "Primera mano de pintura en la zona; habilita colocación de equipos. Segunda mano de pintura en la zona; remate previo a embornado.",
+      "orden_inventario": 65
+    },
+    {
+      "grupo_id": "suelo_radiante",
+      "trabajo": "Suelo radiante",
+      "propiedad": "coordinacion",
+      "orden_ejecucion": 80,
+      "fase_nombre": "Obra previa",
+      "ubicaciones": [
+        {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "1ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "2ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "2ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "3ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "3ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "4ª",
+          "unidad": "A (DPX)",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 1",
+          "planta": "4ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "1ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "1ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "2ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "2ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "3ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "3ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "4ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "4ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "DUPLX ATICO",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 2",
+          "planta": "DUPLX ATICO",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "1ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "1ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "1ª",
+          "unidad": "C",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "2ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "2ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "2ª",
+          "unidad": "C",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "3ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "3ª",
+          "unidad": "B",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "3ª",
+          "unidad": "C",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "4ª",
+          "unidad": "A",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "4ª",
+          "unidad": "B (DPX)",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        },
+        {
+          "edificio": "PORTAL 3",
+          "planta": "4ª",
+          "unidad": "C (DPX)",
+          "estado": "X",
+          "categoria": "TERMINADO"
+        }
+      ],
+      "subtajos": [
+        "Suelo radiante"
+      ],
+      "seccion": "TERMINADO",
+      "seccion_nombre": "Tajos terminados",
+      "n_ubicaciones": 30,
+      "estado_actual": "X: 30",
+      "resumen_categorias": {
+        "TERMINADO": 30
+      },
+      "motivo": "Terminado según la última confirmación válida.",
       "orden_inventario": 66
     }
   ],
@@ -64653,17 +64367,6 @@
       "tajos_afectados": [
         "Casquillos y bombillas",
         "Placas y tapas"
-      ]
-    },
-    {
-      "tarea_id": "doblar_cajas",
-      "trabajo": "Doblar cajas",
-      "estado_actual": "Pendiente",
-      "propiedad": "propio",
-      "desbloquea": 70,
-      "tajos_afectados": [
-        "Mecanizado eléctrico",
-        "Telemecanizado"
       ]
     },
     {
@@ -64689,11 +64392,22 @@
       ]
     },
     {
+      "tarea_id": "doblar_cajas",
+      "trabajo": "Doblar cajas",
+      "estado_actual": "X",
+      "propiedad": "propio",
+      "desbloquea": 58,
+      "tajos_afectados": [
+        "Mecanizado eléctrico",
+        "Telemecanizado"
+      ]
+    },
+    {
       "tarea_id": "telecableado",
       "trabajo": "Telecableado",
-      "estado_actual": "Pendiente",
+      "estado_actual": "X",
       "propiedad": "propio",
-      "desbloquea": 64,
+      "desbloquea": 58,
       "tajos_afectados": [
         "Telembornado",
         "Telemecanizado"
@@ -64704,7 +64418,7 @@
       "trabajo": "Cableado eléctrico",
       "estado_actual": "X",
       "propiedad": "propio",
-      "desbloquea": 53,
+      "desbloquea": 49,
       "tajos_afectados": [
         "Cuadro mecanizado",
         "Embornado eléctrico"
@@ -64768,7 +64482,7 @@
       "trabajo": "Segundas caras de Pladur",
       "estado_actual": "X",
       "propiedad": "externo",
-      "desbloquea": 19,
+      "desbloquea": 18,
       "tajos_afectados": [
         "Doblar cajas"
       ]
@@ -64809,16 +64523,6 @@
       ]
     },
     {
-      "tarea_id": "cuadros_presentados",
-      "trabajo": "Cuadros presentados",
-      "estado_actual": "X",
-      "propiedad": "propio",
-      "desbloquea": 13,
-      "tajos_afectados": [
-        "Cuadro mecanizado"
-      ]
-    },
-    {
       "tarea_id": "montante_electrica",
       "trabajo": "Montante eléctrica",
       "estado_actual": "M",
@@ -64829,11 +64533,21 @@
       ]
     },
     {
+      "tarea_id": "cuadros_presentados",
+      "trabajo": "Cuadros presentados",
+      "estado_actual": "X",
+      "propiedad": "propio",
+      "desbloquea": 11,
+      "tajos_afectados": [
+        "Cuadro mecanizado"
+      ]
+    },
+    {
       "tarea_id": "primera_cara_pladur",
       "trabajo": "Primeras caras de Pladur",
       "estado_actual": "X",
       "propiedad": "externo",
-      "desbloquea": 11,
+      "desbloquea": 10,
       "tajos_afectados": [
         "Tubeado interior"
       ]

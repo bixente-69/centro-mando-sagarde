@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "hoja": "REVISION 2026 BARAKALDO 104V OBRAS ESPECIALES 09122026.html",
+  "obra": "barakaldo",
+  "fecha": "09/12/2026",
+  "revision": "barakaldo__09/12/2026__html_digital__32ce02fc",
+  "origen": "hoja generada rellenada digitalmente (paso 4, sin tinta)",
+  "estados": {
+    "p1__1.2__montante_electrica__A": "/",
+    "p1__1.2__montante_electrica__B": "/",
+    "p1__1.1__montante_sscc__A": "M",
+    "p1__1.1__montante_sscc__B": "M",
+    "p1__1.1__montante_sscc__C": "M",
+    "p1__1.1__montante_sscc__D": "M",
+    "p1__1.2__cuadros_presentados__E": "X",
+    "p1__1.2__tubeado__E": "X",
+    "p1__1.2__portero__E": "M",
+    "p2__2.3__suelo_recrecido__A": "X",
+    "p2__2.3__suelo_recrecido__B": "X",
+    "p2__2.2__perfilado_pladur__A": "M",
+    "p2__2.2__perfilado_pladur__B": "X",
+    "p2__2.2__primera_cara_pladur__B": "X",
+    "p2__2.1__cuadros_presentados__D": "X"
+  }
+}
