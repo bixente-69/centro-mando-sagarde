@@ -4,11 +4,11 @@
   "obra": "2026 BOLUETA ACR",
   "revision": "09/10/2026",
   "sin_base": false,
-  "edad_revision_dias": 62,
+  "edad_revision_dias": 66,
   "revision_caducada": true,
   "estado_obra": null,
   "historial_confirmado_terminado": false,
-  "generado": "10/12/2026 06:44",
+  "generado": "14/12/2026 15:20",
   "resumen": {
     "listos": 4,
     "verificar": 0,
@@ -4602,6 +4602,6 @@
     "El inventario incluye todos los tajos de la base; los terminados aparecen al final.",
     "Los nombres nuevos no se fusionan: quedan SIN CLASIFICAR hasta confirmaciÃ³n.",
     "El orden sigue la secuencia lÃ³gica definida en CATALOGO_TAJOS.json.",
-    "La revisiÃ³n es del 09/10/2026 (62 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
+    "La revisiÃ³n es del 09/10/2026 (66 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
   ]
 }

@@ -22934,29 +22934,30 @@
   ],
   "dudas": [],
   "materiales": {
-    "ultimo_mes": "Noviembre26",
-    "ultima_fecha": "12/11/2026",
-    "dias_desde": 28,
+    "ultimo_mes": "Diciembre26",
+    "ultima_fecha": "14/12/2026",
+    "dias_desde": 0,
     "meses": [
-      "Noviembre26"
+      "Noviembre26",
+      "Diciembre26"
     ],
-    "n_items": 38,
+    "n_items": 50,
     "aviso": null,
     "_meta": {
-      "actualizado": "10/12/2026 06:30"
+      "actualizado": "14/12/2026 15:20"
     }
   },
   "documentos": {
-    "total": 221,
+    "total": 229,
     "por_categoria": {
       "Excel": 2,
       "Imágenes": 141,
-      "Otros": 10,
+      "Otros": 18,
       "PDF": 54,
       "Planos y gráfica": 14
     },
     "_meta": {
-      "actualizado": "10/12/2026 06:30"
+      "actualizado": "10/12/2026 15:01"
     }
   },
   "contactos": []

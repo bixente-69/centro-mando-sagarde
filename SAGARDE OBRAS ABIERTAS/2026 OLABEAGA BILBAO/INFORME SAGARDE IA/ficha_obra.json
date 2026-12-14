@@ -9543,17 +9543,18 @@
   ],
   "dudas": [],
   "materiales": {
-    "ultimo_mes": "Noviembre26",
-    "ultima_fecha": "06/11/2026",
-    "dias_desde": 34,
+    "ultimo_mes": "Diciembre26",
+    "ultima_fecha": "09/12/2026",
+    "dias_desde": 5,
     "meses": [
       "Octubre26",
-      "Noviembre26"
+      "Noviembre26",
+      "Diciembre26"
     ],
     "n_items": 59,
-    "aviso": "No hay entregas registradas desde 06/11/2026 (34 dias). Los datos de consumo/stock pueden estar desfasados.",
+    "aviso": null,
     "_meta": {
-      "actualizado": "10/12/2026 06:30"
+      "actualizado": "14/12/2026 15:20"
     }
   },
   "documentos": {

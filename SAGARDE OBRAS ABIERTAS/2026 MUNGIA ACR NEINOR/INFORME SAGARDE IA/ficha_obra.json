@@ -13213,17 +13213,17 @@
   "materiales": {
     "ultimo_mes": "Mayo26",
     "ultima_fecha": "08/05/2026",
-    "dias_desde": 216,
+    "dias_desde": 220,
     "meses": [
       "Febrero26",
       "Marzo26",
       "Abril26",
       "Mayo26"
     ],
-    "n_items": 50,
-    "aviso": "La hoja de materiales no se actualiza desde 08/05/2026 (216 días). Los datos de consumo/stock pueden estar desfasados.",
+    "n_items": 73,
+    "aviso": "La hoja de materiales no se actualiza desde 08/05/2026 (220 días). Los datos de consumo/stock pueden estar desfasados.",
     "_meta": {
-      "actualizado": "10/12/2026 06:43"
+      "actualizado": "14/12/2026 15:20"
     }
   },
   "documentos": {
