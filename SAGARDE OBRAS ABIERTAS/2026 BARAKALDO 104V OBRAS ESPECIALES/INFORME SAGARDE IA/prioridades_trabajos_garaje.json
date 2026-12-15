@@ -4,11 +4,11 @@
   "obra": "2026 BARAKALDO 104V OBRAS ESPECIALES",
   "revision": "10/11/2026",
   "sin_base": false,
-  "edad_revision_dias": 34,
+  "edad_revision_dias": 35,
   "revision_caducada": true,
   "estado_obra": null,
   "historial_confirmado_terminado": false,
-  "generado": "14/12/2026 15:20",
+  "generado": "15/12/2026 08:09",
   "resumen": {
     "listos": 2,
     "verificar": 0,
@@ -17923,6 +17923,6 @@
     "El inventario incluye todos los tajos de la base; los terminados aparecen al final.",
     "Los nombres nuevos no se fusionan: quedan SIN CLASIFICAR hasta confirmaciÃ³n.",
     "El orden sigue la secuencia lÃ³gica definida en CATALOGO_TAJOS.json.",
-    "La revisiÃ³n es del 10/11/2026 (34 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
+    "La revisiÃ³n es del 10/11/2026 (35 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
   ]
 }
