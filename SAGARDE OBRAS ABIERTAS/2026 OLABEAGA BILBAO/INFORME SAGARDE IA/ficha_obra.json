@@ -9543,31 +9543,30 @@
   ],
   "dudas": [],
   "materiales": {
-    "ultimo_mes": "Diciembre26",
-    "ultima_fecha": "09/12/2026",
-    "dias_desde": 6,
+    "ultimo_mes": "Noviembre26",
+    "ultima_fecha": "06/11/2026",
+    "dias_desde": 40,
     "meses": [
       "Octubre26",
-      "Noviembre26",
-      "Diciembre26"
+      "Noviembre26"
     ],
     "n_items": 59,
-    "aviso": null,
+    "aviso": "No hay entregas registradas desde 06/11/2026 (40 dias). Los datos de consumo/stock pueden estar desfasados.",
     "_meta": {
-      "actualizado": "15/12/2026 08:09"
+      "actualizado": "16/12/2026 07:00"
     }
   },
   "documentos": {
-    "total": 63,
+    "total": 77,
     "por_categoria": {
       "Excel": 2,
       "Imágenes": 6,
       "Otros": 25,
-      "PDF": 27,
+      "PDF": 41,
       "Planos y gráfica": 3
     },
     "_meta": {
-      "actualizado": "10/12/2026 06:30"
+      "actualizado": "16/12/2026 07:00"
     }
   },
   "contactos": []

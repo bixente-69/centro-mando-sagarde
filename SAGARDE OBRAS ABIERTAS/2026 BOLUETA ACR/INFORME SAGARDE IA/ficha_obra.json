@@ -22145,7 +22145,7 @@
   "materiales": {
     "ultimo_mes": "Noviembre26",
     "ultima_fecha": "02/11/2026",
-    "dias_desde": 43,
+    "dias_desde": 44,
     "meses": [
       "Marzo26",
       "Abril26",
@@ -22154,10 +22154,10 @@
       "Julio26",
       "Noviembre26"
     ],
-    "n_items": 61,
-    "aviso": "La hoja de materiales no se actualiza desde 02/11/2026 (43 días). Los datos de consumo/stock pueden estar desfasados.",
+    "n_items": 37,
+    "aviso": "La hoja de materiales no se actualiza desde 02/11/2026 (44 días). Los datos de consumo/stock pueden estar desfasados.",
     "_meta": {
-      "actualizado": "15/12/2026 08:09"
+      "actualizado": "16/12/2026 07:00"
     }
   },
   "documentos": {
