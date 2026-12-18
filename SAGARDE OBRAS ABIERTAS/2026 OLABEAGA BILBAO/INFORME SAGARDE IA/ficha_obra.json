@@ -1724,14 +1724,14 @@
   },
   "estados": {
     "p1__pb__tabicado__L.COMER 1": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__tabicado__L.COMER 2": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__tabicado__A": {
       "v": "X",
@@ -1784,44 +1784,44 @@
       "r": "olabeaga__05/11/2026__html_digital__af24134f"
     },
     "p1__1__rozas_timbres__A": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__rozas_timbres__B": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__2__rozas_timbres__A": {
-      "v": "/",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__2__rozas_timbres__B": {
-      "v": "/",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__rozas_timbres__A": {
-      "v": "/",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__rozas_timbres__B": {
-      "v": "/",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__rozas_timbres__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__rozas_timbres__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__montante_electrica__L.COMER 1": {
       "v": "P",
@@ -1854,24 +1854,24 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p1__3__montante_electrica__A": {
-      "v": "M",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__montante_electrica__B": {
-      "v": "M",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_electrica__A": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_electrica__B": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__montante_teleco__L.COMER 1": {
       "v": "P",
@@ -1894,34 +1894,34 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p1__2__montante_teleco__A": {
-      "v": "M",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__2__montante_teleco__B": {
-      "v": "M",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__montante_teleco__A": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__montante_teleco__B": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_teleco__A": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_teleco__B": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__montante_sscc__L.COMER 1": {
       "v": "P",
@@ -1944,34 +1944,34 @@
       "r": "olabeaga__03/12/2026__html_digital__4696b915"
     },
     "p1__2__montante_sscc__A": {
-      "v": "M",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__2__montante_sscc__B": {
-      "v": "M",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__montante_sscc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__montante_sscc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_sscc__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__montante_sscc__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__tubeado_zzcc__L.COMER 1": {
       "v": "P",
@@ -1994,34 +1994,34 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p1__2__tubeado_zzcc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__2__tubeado_zzcc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__tubeado_zzcc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__tubeado_zzcc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__tubeado_zzcc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__tubeado_zzcc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__cableado_zzcc__L.COMER 1": {
       "v": "P",
@@ -2224,14 +2224,14 @@
       "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
     },
     "p1__pb__primera_cara_pladur__L.COMER 1": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__primera_cara_pladur__L.COMER 2": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__primera_cara_pladur__A": {
       "v": "X",
@@ -2264,9 +2264,9 @@
       "r": "olabeaga__05/11/2026__html_digital__af24134f"
     },
     "p1__4__primera_cara_pladur__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__primera_cara_pladur__B": {
       "v": "X",
@@ -2274,14 +2274,14 @@
       "r": "olabeaga__03/12/2026__html_digital__4696b915"
     },
     "p1__pb__segunda_cara_pladur__L.COMER 1": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__segunda_cara_pladur__L.COMER 2": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__segunda_cara_pladur__A": {
       "v": "X",
@@ -2304,14 +2304,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p1__3__segunda_cara_pladur__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__3__segunda_cara_pladur__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__4__segunda_cara_pladur__A": {
       "v": "P",
@@ -2369,9 +2369,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__4__cuadros_presentados__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__tubeado__L.COMER 1": {
       "v": "P",
@@ -2419,9 +2419,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__4__tubeado__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__cableado__L.COMER 1": {
       "v": "P",
@@ -2524,14 +2524,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__pb__portero__L.COMER 1": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__portero__L.COMER 2": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__portero__A": {
       "v": "M",
@@ -2569,9 +2569,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__4__portero__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__termostatos__L.COMER 1": {
       "v": "P",
@@ -2619,19 +2619,19 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__4__termostatos__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__doblar_cajas__L.COMER 1": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__pb__doblar_cajas__L.COMER 2": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__1__doblar_cajas__A": {
       "v": "X",
@@ -3669,9 +3669,9 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p1__zesp__garaje_lucido__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_falso_techo__z_muk4xw6v_42": {
       "v": "P",
@@ -3679,9 +3679,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__zesp__garaje_tubeado_emp__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "/",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_cableado_emp__z_muk4xw6v_42": {
       "v": "P",
@@ -3689,29 +3689,29 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__zesp__garaje_tubeado_visto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_cableado_visto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_pintura_1_recinto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_alum_fijo_coloc_recinto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_enchufe_coloc__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_cuadro_tubeado_cableado__z_muk4xw6v_42": {
       "v": "P",
@@ -3724,9 +3724,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__zesp__garaje_pintura_2_recinto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_cuadro_embornado__z_muk4xw6v_42": {
       "v": "P",
@@ -3744,19 +3744,19 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p1__zesp__garaje_alum_fijo_embornado_recinto__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_enchufe_embornado__z_muk4xw6v_42": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "N",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_tabicado__z_muk4v7wp_41": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_lucido__z_muk4v7wp_41": {
       "v": "P",
@@ -3959,14 +3959,14 @@
       "r": "olabeaga__02/11/2026__html_digital__e4af310c"
     },
     "p2__3__rozas_timbres__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__rozas_timbres__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__pb__montante_electrica__TRAST 1": {
       "v": "M",
@@ -4084,24 +4084,24 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p2__2__montante_sscc__A": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__2__montante_sscc__B": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__montante_sscc__A": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__montante_sscc__B": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__pb__tubeado_zzcc__TRAST 1": {
       "v": "P",
@@ -4139,14 +4139,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p2__3__tubeado_zzcc__A": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__tubeado_zzcc__B": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__pb__cableado_zzcc__TRAST 1": {
       "v": "P",
@@ -4409,14 +4409,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p2__3__segunda_cara_pladur__A": {
-      "v": "M",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__segunda_cara_pladur__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__pb__cuadros_presentados__TRAST 1": {
       "v": "P",
@@ -4524,9 +4524,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__1__cableado__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__1__cableado__B": {
       "v": "X",
@@ -4569,9 +4569,9 @@
       "r": "olabeaga__27/10/2026__html_digital__07d49f91"
     },
     "p2__1__telecableado__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__1__telecableado__B": {
       "v": "X",
@@ -4704,9 +4704,9 @@
       "r": "olabeaga__27/10/2026__html_digital__07d49f91"
     },
     "p2__1__doblar_cajas__A": {
-      "v": "M",
-      "f": "01/12/2026",
-      "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__1__doblar_cajas__B": {
       "v": "X",
@@ -4974,14 +4974,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__1__techos__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__1__techos__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__2__techos__A": {
       "v": "P",
@@ -5029,14 +5029,14 @@
       "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
     },
     "p2__2__enchapado__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__2__enchapado__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__3__enchapado__A": {
       "v": "P",
@@ -5594,14 +5594,14 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p2__duplx_atico__montante_electrica__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__montante_electrica__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__montante_teleco__A": {
       "v": "X",
@@ -5614,54 +5614,54 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p2__duplx_atico__montante_teleco__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__montante_teleco__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__montante_sscc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__montante_sscc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__montante_sscc__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__montante_sscc__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__tubeado_zzcc__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__tubeado_zzcc__B": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__tubeado_zzcc__A": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__tubeado_zzcc__B": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__cableado_zzcc__A": {
       "v": "P",
@@ -5784,14 +5784,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__4__cuadros_presentados__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__cuadros_presentados__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__cuadros_presentados__A": {
       "v": "P",
@@ -5804,14 +5804,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__4__tubeado__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__tubeado__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__tubeado__A": {
       "v": "P",
@@ -5864,14 +5864,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__4__portero__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__portero__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__portero__A": {
       "v": "P",
@@ -5884,14 +5884,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__4__termostatos__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__4__termostatos__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__duplx_atico__termostatos__A": {
       "v": "P",
@@ -6284,14 +6284,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tabicado__z_muk4qj3k_33": {
-      "v": "/",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_lucido__z_muk4qj3k_33": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_falso_techo__z_muk4qj3k_33": {
       "v": "P",
@@ -6374,14 +6374,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tabicado__z_muk4qkov_34": {
-      "v": "/",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_lucido__z_muk4qkov_34": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_falso_techo__z_muk4qkov_34": {
       "v": "P",
@@ -6389,9 +6389,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tubeado_emp__z_muk4qkov_34": {
-      "v": "/",
-      "f": "30/10/2026",
-      "r": "olabeaga__30/10/2026__html_digital__942f56d6"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_cableado_emp__z_muk4qkov_34": {
       "v": "P",
@@ -6464,9 +6464,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tabicado__z_muk4qu6x_37": {
-      "v": "/",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_lucido__z_muk4qu6x_37": {
       "v": "P",
@@ -6554,9 +6554,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tabicado__z_muk51fcr_43": {
-      "v": "/",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_lucido__z_muk51fcr_43": {
       "v": "P",
@@ -6644,9 +6644,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p2__zesp__garaje_tabicado__z_muk4qr18_36": {
-      "v": "/",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_lucido__z_muk4qr18_36": {
       "v": "P",
@@ -6799,14 +6799,14 @@
       "r": "olabeaga__05/10/2026__html_digital__02249744"
     },
     "p3__4__tabicado__A": {
-      "v": "M",
-      "f": "05/10/2026",
-      "r": "olabeaga__05/10/2026__html_digital__02249744"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__tabicado__B": {
-      "v": "M",
-      "f": "05/10/2026",
-      "r": "olabeaga__05/10/2026__html_digital__02249744"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__rozas_timbres__A": {
       "v": "X",
@@ -7279,14 +7279,14 @@
       "r": "olabeaga__11/11/2026__html_digital__7f5c8119"
     },
     "p3__4__cuadros_presentados__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__cuadros_presentados__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__tubeado__A": {
       "v": "X",
@@ -7319,14 +7319,14 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p3__4__tubeado__A": {
-      "v": "M",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__tubeado__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__cableado__A": {
       "v": "X",
@@ -7439,14 +7439,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p3__4__portero__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__portero__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__termostatos__A": {
       "v": "M",
@@ -7479,14 +7479,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p3__4__termostatos__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__termostatos__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__doblar_cajas__A": {
       "v": "X",
@@ -7499,24 +7499,24 @@
       "r": "olabeaga__03/12/2026__html_digital__4696b915"
     },
     "p3__2__doblar_cajas__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__2__doblar_cajas__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__3__doblar_cajas__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "/",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__3__doblar_cajas__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "/",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__doblar_cajas__A": {
       "v": "P",
@@ -7729,14 +7729,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p3__1__techos__A": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__techos__B": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__2__techos__A": {
       "v": "P",
@@ -7779,14 +7779,14 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p3__2__enchapado__A": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__2__enchapado__B": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__3__enchapado__A": {
       "v": "P",
@@ -8249,9 +8249,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p3__zesp__garaje_tabicado__z_muk5ao5z_48": {
-      "v": "M",
-      "f": "30/10/2026",
-      "r": "olabeaga__30/10/2026__html_digital__942f56d6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__zesp__garaje_lucido__z_muk5ao5z_48": {
       "v": "P",
@@ -8519,9 +8519,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p3__1__techos__C": {
-      "v": "/",
-      "f": "27/11/2026",
-      "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__1__enchapado__C": {
       "v": "X",
@@ -8674,9 +8674,9 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p3__2__doblar_cajas__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__2__embornado__C": {
       "v": "P",
@@ -8709,9 +8709,9 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p3__2__enchapado__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__2__pintura_primera__C": {
       "v": "P",
@@ -8859,9 +8859,9 @@
       "r": "olabeaga__27/11/2026__html_digital__3fa8b34e"
     },
     "p3__3__doblar_cajas__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "/",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__3__embornado__C": {
       "v": "P",
@@ -9009,14 +9009,14 @@
       "r": "olabeaga__20/11/2026__html_digital__afd744f6"
     },
     "p3__4__segunda_cara_pladur__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "/",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__cuadros_presentados__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__tubeado__C": {
       "v": "M",
@@ -9034,14 +9034,14 @@
       "r": "olabeaga__04/10/2026__html_digital__b404d424"
     },
     "p3__4__portero__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__termostatos__C": {
-      "v": "P",
-      "f": "04/10/2026",
-      "r": "olabeaga__04/10/2026__html_digital__b404d424"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p3__4__doblar_cajas__C": {
       "v": "P",
@@ -9214,9 +9214,9 @@
       "r": "olabeaga__14/10/2026__html_digital__6d44d1c2"
     },
     "p1__zesp__garaje_tabicado__z_mv84bl2d_9": {
-      "v": "M",
-      "f": "20/11/2026",
-      "r": "olabeaga__20/11/2026__html_digital__afd744f6"
+      "v": "X",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p1__zesp__garaje_tubeado_emp__z_mv84bl2d_9": {
       "v": "P",
@@ -9244,9 +9244,9 @@
       "r": "olabeaga__01/12/2026__html_digital__7bbd3299"
     },
     "p2__zesp__garaje_tubeado_emp__z_mvuud7be_9": {
-      "v": "/",
-      "f": "03/12/2026",
-      "r": "olabeaga__03/12/2026__html_digital__4696b915"
+      "v": "M",
+      "f": "18/12/2026",
+      "r": "olabeaga__18/12/2026__html_digital__7c853b20"
     },
     "p2__zesp__garaje_cableado_emp__z_mvuud7be_9": {
       "v": "P",
@@ -9539,34 +9539,52 @@
       "procesada": "10/12/2026 06:30",
       "celdas": 1251,
       "cambios": 0
+    },
+    {
+      "id": "olabeaga__18/12/2026__html_digital__7c853b20",
+      "fecha": "18/12/2026",
+      "origen": "hoja generada rellenada digitalmente, leida por la IA",
+      "celdas_medidas": 509,
+      "celdas_cambiadas": 132,
+      "ubicaciones_nuevas": 0,
+      "ubicaciones_retiradas": 0,
+      "celdas_retiradas": 0
+    },
+    {
+      "id": "rev_18122026",
+      "fecha": "18/12/2026",
+      "procesada": "18/12/2026 14:51",
+      "celdas": 1243,
+      "cambios": 0
     }
   ],
   "dudas": [],
   "materiales": {
-    "ultimo_mes": "Noviembre26",
-    "ultima_fecha": "06/11/2026",
-    "dias_desde": 40,
+    "ultimo_mes": "Diciembre26",
+    "ultima_fecha": "09/12/2026",
+    "dias_desde": 9,
     "meses": [
       "Octubre26",
-      "Noviembre26"
+      "Noviembre26",
+      "Diciembre26"
     ],
     "n_items": 59,
-    "aviso": "No hay entregas registradas desde 06/11/2026 (40 dias). Los datos de consumo/stock pueden estar desfasados.",
+    "aviso": null,
     "_meta": {
-      "actualizado": "16/12/2026 07:00"
+      "actualizado": "18/12/2026 14:51"
     }
   },
   "documentos": {
-    "total": 77,
+    "total": 78,
     "por_categoria": {
       "Excel": 2,
       "Imágenes": 6,
-      "Otros": 25,
+      "Otros": 26,
       "PDF": 41,
       "Planos y gráfica": 3
     },
     "_meta": {
-      "actualizado": "16/12/2026 07:00"
+      "actualizado": "18/12/2026 14:51"
     }
   },
   "contactos": []

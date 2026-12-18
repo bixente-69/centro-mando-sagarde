@@ -4,11 +4,11 @@
   "obra": "2025 GERNIKA 32V",
   "revision": "05/11/2026",
   "sin_base": false,
-  "edad_revision_dias": 41,
+  "edad_revision_dias": 43,
   "revision_caducada": true,
   "estado_obra": null,
   "historial_confirmado_terminado": false,
-  "generado": "16/12/2026 06:59",
+  "generado": "18/12/2026 15:25",
   "resumen": {
     "listos": 3,
     "verificar": 0,
@@ -42953,6 +42953,6 @@
     "El inventario incluye todos los tajos de la base; los terminados aparecen al final.",
     "Los nombres nuevos no se fusionan: quedan SIN CLASIFICAR hasta confirmación.",
     "El orden sigue la secuencia lógica definida en CATALOGO_TAJOS.json.",
-    "La revisión es del 05/11/2026 (41 días). Los tajos conservan su clasificación; confirmar en obra antes de ejecutar."
+    "La revisión es del 05/11/2026 (43 días). Los tajos conservan su clasificación; confirmar en obra antes de ejecutar."
   ]
 }

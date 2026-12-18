@@ -38,17 +38,17 @@ mano y ningún script lo toca**: un generador que rehiciera la prosa borraría
 el criterio de quien la escribió.
 
 <!-- AUTO:estado -->
-*Lo reescribe `_SISTEMA/MOTOR/scripts/actualizar_mapa_mental.py` en cada `Actualizar_Sagarde.bat`. La fecha es la de la última vez que alguna cifra cambió: 10/12/2026 06:47. No editar a mano.*
+*Lo reescribe `_SISTEMA/MOTOR/scripts/actualizar_mapa_mental.py` en cada `Actualizar_Sagarde.bat`. La fecha es la de la última vez que alguna cifra cambió: 18/12/2026 15:27. No editar a mano.*
 
 **12** carpetas de obra abiertas · **6** en el registro único · **6** con panel · **5** con ficha. En todo el árbol, **407** `.py` y **9** `.bat`.
 
 | Obra | Ubic. | Tajos | Celdas | X | M | / | P | ? | N | % |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2025 GERNIKA 32V | 32 | 38 | 1216 | 1144 | 40 | 5 | 19 | – | 8 | 96.8 |
-| 2026 BARAKALDO 104V OBRAS ESPECIALES | 120 | 68 | 4140 | 73 | 18 | 14 | 4001 | – | 34 | 2.2 |
+| 2026 BARAKALDO 104V OBRAS ESPECIALES | 120 | 68 | 4140 | 73 | 18 | 14 | 3823 | – | 212 | 2.3 |
 | 2026 BOLUETA ACR | 106 | 73 | 3837 | 3048 | 336 | 26 | 234 | – | 193 | 88.1 |
 | 2026 MUNGIA ACR NEINOR | 62 | 38 | 2356 | 2083 | 66 | 21 | 186 | – | – | 90.3 |
-| 2026 OLABEAGA BILBAO | 49 | 72 | 1519 | 310 | 108 | 48 | 987 | – | 66 | 24.0 |
+| 2026 OLABEAGA BILBAO | 49 | 72 | 1519 | 404 | 90 | 17 | 926 | – | 82 | 28.6 |
 
 `X` terminado · `M` mas del 50 % · `/` iniciado · `P` pendiente confirmado · `?` sin mirar · `N` no aplica.
 <!-- /AUTO:estado -->
@@ -62,7 +62,7 @@ entonces cada publicación comprueba una por una las rutas que este documento
 declara y publica aquí las que no llevan a ninguna parte.
 
 <!-- AUTO:rutas_muertas -->
-*Se comprueban en cada `Actualizar_Sagarde.bat`. Ninguna ruta declarada en este documento apunta a un sitio que no exista (última variación: 10/12/2026 06:47).*
+*Se comprueban en cada `Actualizar_Sagarde.bat`. Ninguna ruta declarada en este documento apunta a un sitio que no exista (última variación: 18/12/2026 15:27).*
 <!-- /AUTO:rutas_muertas -->
 
 | Campo | Valor |

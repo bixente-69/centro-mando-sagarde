@@ -22145,7 +22145,7 @@
   "materiales": {
     "ultimo_mes": "Noviembre26",
     "ultima_fecha": "02/11/2026",
-    "dias_desde": 44,
+    "dias_desde": 46,
     "meses": [
       "Marzo26",
       "Abril26",
@@ -22154,24 +22154,24 @@
       "Julio26",
       "Noviembre26"
     ],
-    "n_items": 37,
-    "aviso": "La hoja de materiales no se actualiza desde 02/11/2026 (44 días). Los datos de consumo/stock pueden estar desfasados.",
+    "n_items": 61,
+    "aviso": "La hoja de materiales no se actualiza desde 02/11/2026 (46 días). Los datos de consumo/stock pueden estar desfasados.",
     "_meta": {
-      "actualizado": "16/12/2026 07:00"
+      "actualizado": "18/12/2026 15:25"
     }
   },
   "documentos": {
-    "total": 145,
+    "total": 147,
     "por_categoria": {
       "Excel": 7,
       "Imágenes": 78,
-      "Otros": 24,
+      "Otros": 26,
       "PDF": 24,
       "Planos y gráfica": 1,
       "Word": 11
     },
     "_meta": {
-      "actualizado": "10/12/2026 06:29"
+      "actualizado": "18/12/2026 15:25"
     }
   },
   "contactos": []

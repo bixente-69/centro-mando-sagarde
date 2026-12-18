@@ -4,11 +4,11 @@
   "obra": "2026 OLABEAGA BILBAO",
   "revision": "27/10/2026",
   "sin_base": false,
-  "edad_revision_dias": 50,
+  "edad_revision_dias": 52,
   "revision_caducada": true,
   "estado_obra": null,
   "historial_confirmado_terminado": false,
-  "generado": "16/12/2026 07:00",
+  "generado": "18/12/2026 15:25",
   "resumen": {
     "listos": 4,
     "verificar": 0,
@@ -12525,6 +12525,6 @@
     "El inventario incluye todos los tajos de la base; los terminados aparecen al final.",
     "Los nombres nuevos no se fusionan: quedan SIN CLASIFICAR hasta confirmaciÃ³n.",
     "El orden sigue la secuencia lÃ³gica definida en CATALOGO_TAJOS.json.",
-    "La revisiÃ³n es del 27/10/2026 (50 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
+    "La revisiÃ³n es del 27/10/2026 (52 dÃ­as). Los tajos conservan su clasificaciÃ³n; confirmar en obra antes de ejecutar."
   ]
 }
